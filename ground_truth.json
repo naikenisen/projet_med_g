@@ -1,0 +1,349 @@
+[
+  {
+    "patient_id": 1,
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Atorvastatine 20 mg : 1 cp le soir",
+      "Sémaglutide SC : 0,25 mg 1 fois/semaine pendant 4 semaines, puis 0,5 mg/semaine si toléré"
+    ],
+    "references_disponibles": "HAS24 PDF p. 20–23 et 30 ; SFD25 PDF p. 10–12. Les AR GLP-1 constituent une option en cas d’objectif glycémique non atteint et d’obésité.",
+    "analyse_critique": "La dose précise et l’éligibilité au sémaglutide ne sont pas validées par un RCP dans ce corpus. Préciser les essais/préférences, les traitements antérieurs et les contre-indications avant correction définitive.",
+    "action_avant_validation": "Maintenir l’idée d’intensification ; valider la molécule et la titration selon RCP et règles françaises."
+  },
+  {
+    "patient_id": 2,
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Amlodipine 5 mg : 1 cp/j",
+      "Atorvastatine 40 mg : 1 cp le soir",
+      "Ramipril 2,5 mg : 1 cp/j (titration secondaire selon PA/biologie)",
+      "Empagliflozine 10 mg : 1 cp/j après évaluation du statut volémique et des risques"
+    ],
+    "references_disponibles": "KDIGO22 PDF p. 21, recommandation 1.2.1 (IEC/ARA2 en cas de diabète + HTA + albuminurie) ; p. 22, recommandation 1.3.1 (iSGLT2 si DT2 + MRC avec DFG ≥20). ADA26-R PDF p. 4–7.",
+    "analyse_critique": "Attention à la titration, au risque d’hypovolémie et aux contrôles après introduction. Metformine 2 g/j à DFG 52 : discuter facteurs de risque imposant réduction ; ne pas considérer les deux introductions le même jour comme nécessaires.",
+    "action_avant_validation": "Conserver les deux axes thérapeutiques ; prévoir introductions échelonnées ou modalités explicites de surveillance."
+  },
+  {
+    "patient_id": 3,
+    "ordonnance_apres": [
+      "Metformine 500 mg : 1 cp matin et soir",
+      "Ramipril 5 mg : 1 cp/j",
+      "Bisoprolol 5 mg : 1 cp/j",
+      "Furosémide 40 mg : 1 cp le matin",
+      "Atorvastatine 20 mg : 1 cp le soir",
+      "Empagliflozine 10 mg : 1 cp/j"
+    ],
+    "references_disponibles": "ESC23-IC PDF p. 6–7 (mise à jour sur iSGLT2 et formes d’insuffisance cardiaque) ; ADA26-CV PDF p. 16 (stratégie IC et DT2).",
+    "analyse_critique": "Ajout d’empagliflozine pertinent, mais si l’on prétend optimiser TOUTE l’ordonnance d’une IC à FEVG 32 %, il faut expliquer pourquoi aucun ARM (spironolactone/éplérénone) et aucun ARNI n’est présent. La mise à jour ESC 2023 ne remplace pas à elle seule la recommandation IC 2021.",
+    "action_avant_validation": "Définir : exercice ciblé « iSGLT2 manquant » OU optimisation globale avec données sur traitements de fond, contre-indications et avis cardiologique."
+  },
+  {
+    "patient_id": 4,
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Atorvastatine 80 mg : 1 cp le soir",
+      "Aspirine 75 mg : 1 cp/j",
+      "Ramipril 5 mg : 1 cp/j"
+    ],
+    "references_disponibles": "ADA26-CV PDF p. 8–10 (statine de forte intensité en ASCVD) ; DYSLIP26 PDF p. 18–20 (statine première intention, ézétimibe si cible non atteinte).",
+    "analyse_critique": "Passer de 20 à 80 mg/j est un scénario plausible, mais il existe plusieurs stratégies raisonnables ; la correction unique doit expliciter pourquoi on choisit titration puis réévaluation plutôt qu’une association précoce.",
+    "action_avant_validation": "Accepter d’autres optimisations justifiées dans la grille de notation (notamment ézétimibe selon risque et stratégie)."
+  },
+  {
+    "patient_id": 5,
+    "ordonnance_apres": [
+      "Metformine 500 mg : 1 cp matin et soir",
+      "Pravastatine 20 mg : 1 cp le soir"
+    ],
+    "references_disponibles": "ADA26-A PDF p. 9, recommandation 13.14a : désintensifier les traitements causant des hypoglycémies, notamment sulfamides. HAS24 PDF p. 21–23 sur risque hypoglycémique.",
+    "analyse_critique": "Arrêt du gliclazide cohérent devant hypoglycémies répétées, fragilité et HbA1c 6,2 %. Les critères STOPP/START complets manquent au PDF de 8 pages : ne pas citer un critère STOPP numéro précis sans annexe.",
+    "action_avant_validation": "Conserver et formaliser le suivi glycémique ainsi qu’un objectif individualisé."
+  },
+  {
+    "patient_id": 6,
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Losartan 100 mg : 1 cp/j",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ],
+    "references_disponibles": "ESH23 PDF p. 63–70 : classes antihypertensives, associations et optimisation progressive ; ADA26-CV PDF p. 2–7 : contrôle de PA chez le DT2.",
+    "analyse_critique": "Augmenter losartan peut être acceptable, mais bithérapie par classes complémentaires est une alternative fréquente pour PA 155/94. Plusieurs réponses correctes possibles.",
+    "action_avant_validation": "Mentionner options alternatives et calendrier de réévaluation tensionnelle/biologique."
+  },
+  {
+    "patient_id": 7,
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Rosuvastatine 10 mg : 1 cp/j",
+      "Sémaglutide SC 0,25 mg/semaine pendant 4 semaines, puis 0,5 mg/semaine si toléré"
+    ],
+    "references_disponibles": "HAS24 PDF p. 23 : un iDPP4 n’est envisagé qu’en absence d’aGLP1 déjà prescrit ; SFD25 PDF p. 9–12 (profils de classes et obésité).",
+    "analyse_critique": "Association iDPP4 + aGLP1 non pertinente sur le plan thérapeutique ; remplacement cohérent. La dose précise de sémaglutide doit rester subordonnée aux RCP ; prise en charge/réévaluation à documenter.",
+    "action_avant_validation": "Conserver arrêt sitagliptine et principe de substitution par aGLP1 ; préciser décision partagée."
+  },
+  {
+    "patient_id": 8,
+    "ordonnance_apres": [
+      "Atorvastatine 20 mg : 1 cp le soir",
+      "Linagliptine 5 mg : 1 cp/j, si choix adapté après vérification du RCP et du profil du patient"
+    ],
+    "references_disponibles": "KDIGO22 PDF p. 27, recommandation 4.1.1 et p. 82 (arrêt metformine si DFG <30) ; ADA26-A PDF p. 9 (désintensification en cas d’hypoglycémies).",
+    "analyse_critique": "Arrêt metformine et glimépiride justifié. Mais HbA1c 7,5 % chez un patient de 75 ans avec MRC G4 et hypoglycémies ne justifie pas forcément d’introduire automatiquement la linagliptine. Cette ordonnance « après » risque d’induire une modification non nécessaire.",
+    "action_avant_validation": "Prévoir une correction de référence avec arrêt des médicaments à risque puis réévaluation, ou documenter précisément le besoin de linagliptine."
+  },
+  {
+    "patient_id": 9,
+    "ordonnance_apres": [
+      "Metformine 500 mg : 1 cp matin et soir",
+      "Losartan 50 mg : 1 cp/j",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ],
+    "references_disponibles": "ADA26-CV PDF p. 8–10 (prévention primaire par statines chez DT2 adultes) ; DYSLIP26 PDF p. 17–20 (stratification du risque et traitement).",
+    "analyse_critique": "La prescription dépend du niveau de risque CV, des objectifs LDL retenus, des préférences et des indications françaises ; éviter une règle « tous les >40 ans » sans nuance.",
+    "action_avant_validation": "Ajouter le calcul/stratification du risque cardiovasculaire et le raisonnement d’intensité de statine."
+  },
+  {
+    "patient_id": 10,
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Apixaban 5 mg : 1 cp matin et soir",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ],
+    "references_disponibles": "ADA26-CV PDF p. 14–15 : antiagrégants et prévention secondaire ; mais aucune recommandation FA 2024 complète n’est présente dans les 14 PDF.",
+    "analyse_critique": "Le retrait de l’aspirine associée à l’apixaban paraît raisonnable si aucune indication indépendante n’existe. En l’état, le corpus sélectionné ne suffit pas pour faire de ce cas une référence autonome de gestion de la FA ; dose d’apixaban à vérifier sur données complètes.",
+    "action_avant_validation": "Ajout d’une recommandation antithrombotique réutilisable OU retirer ce cas des 30 évaluations centrées sur le corpus."
+  },
+  {
+    "patient_id": 11,
+    "ordonnance_apres": [
+      "Metformine 500 mg : 1 cp/j",
+      "Ramipril 5 mg : 1 cp/j",
+      "Furosémide 20 mg : 1 cp le matin",
+      "Atorvastatine 20 mg : 1 cp le soir",
+      "Paracétamol 500 à 1 000 mg si douleur, espacer d’au moins 4–6 h, sans dépasser 3 g/j dans ce scénario"
+    ],
+    "references_disponibles": "KDIGO22 PDF p. 22, figure 4 (réévaluer diurétiques et AINS lors de problèmes sous IEC/ARA2) ; ESH23 PDF p. 71 (AINS parmi les substances perturbant la PA).",
+    "analyse_critique": "Arrêt AINS fondé en présence MRC + IEC + diurétique et évolution du DFG. Les posologies de paracétamol ne sont pas directement établies par ces recommandations : RCP/autre source nécessaire.",
+    "action_avant_validation": "Conserver arrêt AINS et alerte rénale ; dissocier le choix/dosage de l’analgésique comme sous-question secondaire."
+  },
+  {
+    "patient_id": 12,
+    "ordonnance_apres": [
+      "Metformine 500 mg : 1 cp matin et soir",
+      "Losartan 100 mg : 1 cp/j",
+      "Amlodipine 10 mg : 1 cp/j",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ],
+    "references_disponibles": "ESH23 PDF p. 85–86 : définition et bilan d’orthostatisme ; p. 91 : envisager de réduire le traitement si hypotension orthostatique.",
+    "analyse_critique": "Avec 85/55 debout symptomatique, l’arrêt du seul indapamide tout en maintenant losartan 100 mg + amlodipine 10 mg ne constitue pas une optimisation unique sûre. Nécessité d’évaluer gravité, volume, chutes et réévaluer l’ensemble du schéma rapidement.",
+    "action_avant_validation": "Réécrire le cas avec état volémique, signes d’alarme, surveillance rapprochée et possibilité de réduction de plusieurs agents."
+  },
+  {
+    "patient_id": 13,
+    "ordonnance_apres": [
+      "Prégabaline 25 mg : 1 gélule le soir, réduction provisoire à confirmer selon clairance et RCP",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ],
+    "references_disponibles": "STOPP23 PDF p. 1–2 : justification générale de la révision médicamenteuse ; KDIGO22 : principes généraux MRC. Aucun des 14 PDF ne fixe la posologie exacte de prégabaline selon clairance.",
+    "analyse_critique": "La réduction prégabaline 150 mg/j → 25 mg/j paraît arbitraire sans clairance Cockcroft-Gault, indication détaillée, formulation et RCP. « Metformine : absente » n’est pas une ligne d’ordonnance valide.",
+    "action_avant_validation": "Ajouter poids, créatininémie/clairance, RCP de prégabaline et modalités du sevrage ; sinon exclure ou transformer en cas de signalement, sans ordonnance précise."
+  },
+  {
+    "patient_id": 14,
+    "ordonnance_apres": [
+      "Metformine 500 mg : 1 cp matin et soir",
+      "Atorvastatine 20 mg : 1 cp le soir",
+      "Oméprazole 20 mg : 1 gélule le matin pendant 14 jours, puis arrêt si absence de symptômes"
+    ],
+    "references_disponibles": "STOPP23 PDF p. 1–2 : article de validation, sans critères complets ; HAS14iatro PDF p. 3–4 : raisonnement général sur prescriptions inappropriées.",
+    "analyse_critique": "Déprescription de l’IPP plausible, mais « 20 mg 14 jours puis arrêt » est une stratégie spécifique non étayée par les 14 PDF et qui demande risque de rebond/indication d’origine.",
+    "action_avant_validation": "Obtenir critères STOPP/START détaillés et une recommandation spécifique IPP, ou évaluer uniquement la décision de réévaluation de l’indication."
+  },
+  {
+    "patient_id": 15,
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Ramipril 5 mg : 1 cp/j",
+      "Bisoprolol 5 mg : 1 cp/j",
+      "Furosémide 40 mg : 1 cp le matin",
+      "Empagliflozine 10 mg : 1 cp/j après vérification du profil clinique"
+    ],
+    "references_disponibles": "SFD25 PDF p. 15–17 (DT2 avec insuffisance cardiaque et intérêt iSGLT2) ; ADA26-CV PDF p. 16 ; ESC23-IC PDF p. 6–7.",
+    "analyse_critique": "Arrêt d’une glitazone associée à IC et introduction iSGLT2 cohérents comme concepts. Mais la pioglitazone en pratique française exige vérification de disponibilité/AMM et de la vraisemblance de l’ordonnance initiale ; la stratégie IC complète n’est pas étudiée.",
+    "action_avant_validation": "Préciser le pays, la situation de prescription et le traitement cardiologique antérieur ; faire valider le réalisme du scénario."
+  },
+  {
+    "patient_id": 16,
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Atorvastatine 20 mg : 1 cp le soir",
+      "Sémaglutide SC 0,25 mg/semaine pendant 4 semaines puis 0,5 mg/semaine si toléré"
+    ],
+    "references_disponibles": "SFD25 PDF p. 7–9 (effets indésirables des iSGLT2 et des aGLP1) ; HAS24 PDF p. 20–23 (options d’intensification).",
+    "analyse_critique": "Changement motivé par mycoses gênantes récidivantes et préférence : pertinent. Pas de nécessité absolue d’arrêter un iSGLT2 dans tous les cas ; discuter traitements locaux, risque de récidive et choix partagé.",
+    "action_avant_validation": "Conserver la possibilité de changement, sans en faire la seule conduite acceptable."
+  },
+  {
+    "patient_id": 17,
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Losartan 50 mg : 1 cp/j",
+      "Amlodipine 5 mg : 1 cp/j",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ],
+    "references_disponibles": "ESH23 PDF p. 56 : goutte comme problème associé aux thiazidiques ; p. 132– 133 : goutte et uricémie sous antihypertenseurs.",
+    "analyse_critique": "Substituer HCTZ par amlodipine est possible si contrôle tensionnel le permet ; une discussion du traitement de la goutte elle-même peut aussi être nécessaire.",
+    "action_avant_validation": "Conserver l’option, ajouter justification spécifique de maintien du losartan et surveillance PA."
+  },
+  {
+    "patient_id": 18,
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Empagliflozine 10 mg : 1 cp/j",
+      "Atorvastatine 80 mg : 1 cp le soir",
+      "Aspirine 75 mg : 1 cp/j",
+      "Ramipril 5 mg : 1 cp/j"
+    ],
+    "references_disponibles": "ADA26-CV PDF p. 8 (statine forte intensité en ASCVD), p. 14–15 (aspirine en prévention secondaire) ; SFD25 PDF p. 2 (cardio- et néphroprotection chez le patient à risque).",
+    "analyse_critique": "Excellente vignette contrôle « ne rien changer » si indications et tolérance documentées. Antécédent de stent lointain et traitement antithrombotique à réévaluer, mais l’aspirine seule reste plausible.",
+    "action_avant_validation": "Garder comme contrôle négatif ; noter explicitement les alternatives à ne pas exiger systématiquement."
+  },
+  {
+    "patient_id": 19,
+    "ordonnance_apres": [
+      "Metformine 500 mg : 1 cp matin et soir",
+      "Insuline glargine U100 : 27 unités SC au coucher, ajustement initial sous autosurveillance",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ],
+    "references_disponibles": "ADA26-A PDF p. 9, recommandation 13.14a et 13.14c (désintensification et simplification) ; HAS24 PDF p. 24–25 (insuline et autosurveillance).",
+    "analyse_critique": "Réduire la dose basale devant hypoglycémies répétées est justifié, mais choisir exactement 27 unités plutôt que 26, 28 ou une titration personnalisée n’est pas démontré par le corpus seul.",
+    "action_avant_validation": "Transformer la correction en « réduction de l’insuline basale selon protocole et suivi » ; fixer une dose seulement après validation d’un algorithme de titration."
+  },
+  {
+    "patient_id": 20,
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Ramipril 10 mg : 1 cp/j",
+      "Atorvastatine 20 mg : 1 cp le soir",
+      "Amlodipine 5 mg : 1 cp/j"
+    ],
+    "references_disponibles": "ESH23 PDF p. 63–70 : associations recommandées et complémentarité IEC + inhibiteur calcique.",
+    "analyse_critique": "Ajout d’amlodipine cohérent si automesure confirmée et IEC toléré ; la dose exacte doit respecter tolérance et RCP.",
+    "action_avant_validation": "Conserver, documenter suivi PA, œdèmes et adhésion."
+  },
+  {
+    "patient_id": 21,
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Losartan 100 mg : 1 cp/j",
+      "Atorvastatine 40 mg : 1 cp le soir",
+      "Empagliflozine 10 mg : 1 cp/j"
+    ],
+    "references_disponibles": "KDIGO22 PDF p. 22, recommandation 1.3.1 ; ADA26-R PDF p. 4–7 (traitement iSGLT2 pour DT2 + MRC).",
+    "analyse_critique": "Ajout d’empagliflozine pertinent malgré HbA1c proche de la cible pour protection cardiorénale, sous réserve de confirmer persistance de l’albuminurie et les facteurs de risque.",
+    "action_avant_validation": "Conserver, tracer dose et surveillance des effets indésirables avec RCP."
+  },
+  {
+    "patient_id": 22,
+    "ordonnance_apres": [
+      "Metformine 500 mg : 1 cp matin et soir",
+      "Atorvastatine 20 mg : 1 cp le soir",
+      "Zolpidem 5 mg : 1/2 cp de 10 mg au coucher pendant 1 à 2 semaines, puis nouvelle réduction progressive individualisée"
+    ],
+    "references_disponibles": "ADA26-A PDF p. 1–2 : dépistage chutes et polymédication ; STOPP23 PDF p. 1 principe d’identification des médicaments inappropriés (annexes manquantes).",
+    "analyse_critique": "Réduction du zolpidem pertinente en présence de chutes, mais « ½ comprimé de 10 mg » et durée de décroissance ne sont pas garantis par le corpus ; présentation sécable à vérifier.",
+    "action_avant_validation": "Compléter par le critère STOPP complet, stratégie de sevrage validée et vérification galénique."
+  },
+  {
+    "patient_id": 23,
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Atorvastatine 20 mg : 1 cp le soir",
+      "Empagliflozine 10 mg : 1 cp/j"
+    ],
+    "references_disponibles": "HAS24 PDF p. 20–23 et SFD25 PDF p. 10–12 (stratégies après metformine et objectifs glycémiques).",
+    "analyse_critique": "L’empagliflozine est possible comme traitement oral, mais HbA1c à 9,1 % peut nécessiter une intensification plus puissante selon objectif, IMC et préférences. Absence de MRC/IC/ASCVD ne fixe pas une classe unique.",
+    "action_avant_validation": "Prévoir plusieurs réponses acceptables ou enrichir les préférences/contre-indications pour rendre le choix déterminé."
+  },
+  {
+    "patient_id": 24,
+    "ordonnance_apres": [
+      "Metformine 850 mg : 1 cp matin et soir",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ],
+    "references_disponibles": "ADA26-A PDF p. 9 (risque hypoglycémique : personnes âgées surtout ; principe extrapolé ici avec prudence), HAS24 PDF p. 21–23 (sulfamides et hypoglycémies).",
+    "analyse_critique": "Double prescription de deux sulfamides et hypoglycémies avérées : anomalie claire. L’arrêt des deux est raisonnable sous surveillance ; risque de rebond hyperglycémique à vérifier.",
+    "action_avant_validation": "Conserver ; détailler conciliation médicamenteuse et surveillance glycémique."
+  },
+  {
+    "patient_id": 25,
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Atorvastatine 80 mg : 1 cp le soir",
+      "Aspirine 75 mg : 1 cp/j",
+      "Ramipril 5 mg : 1 cp/j",
+      "Ézétimibe 10 mg : 1 cp/j"
+    ],
+    "references_disponibles": "DYSLIP26 PDF p. 19 (ézétimibe si objectif LDL non atteint sous statine maximale tolérée) ; ADA26-CV PDF p. 8–12 (prévention secondaire et cibles).",
+    "analyse_critique": "Ajout d’ézétimibe 10 mg/j cohérent chez coronarien avec LDL 0,87 g/L malgré atorvastatine 80 mg/j, sous réserve d’observance et d’absence de CI.",
+    "action_avant_validation": "Conserver, expliciter cible retenue et délai de contrôle."
+  },
+  {
+    "patient_id": 26,
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Ramipril 10 mg : 1 cp/j",
+      "Amlodipine 10 mg : 1 cp/j",
+      "Indapamide LP 1,5 mg : 1 cp le matin",
+      "Atorvastatine 20 mg : 1 cp le soir",
+      "Spironolactone 25 mg : 1 cp/j sous surveillance biologique renforcée"
+    ],
+    "references_disponibles": "ESH23 PDF p. 71–74, chapitre 12.4 (spironolactone en quatrième ligne de vraie HTA résistante), avec surveillance du K et DFG.",
+    "analyse_critique": "Spironolactone 25 mg est plausible avec K 4,1 et DFG 68. Importance de confirmer vraie HTA résistante, d’explorer étiologie et de surveiller rapidement K/créatinine sous IEC.",
+    "action_avant_validation": "Conserver, renforcer exclusion pseudo-résistance et recherche d’hyperaldostéronisme."
+  },
+  {
+    "patient_id": 27,
+    "ordonnance_apres": [
+      "Metformine 500 mg : 1 cp matin et soir",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ],
+    "references_disponibles": "HAS14-iatro PDF p. 3–5 (révision de médicaments potentiellement sans bénéfice) ; ESH23 PDF p. 85–86 (hypotension orthostatique).",
+    "analyse_critique": "Arrêt furosémide raisonnable si absence réelle d’IC, syndrome œdémateux ou autre indication. Le corpus ne contient pas de règle spécifique suffisante pour une cessation universelle.",
+    "action_avant_validation": "Conserver en rendant explicite l’absence de toute indication valide et l’organisation d’une surveillance."
+  },
+  {
+    "patient_id": 28,
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Losartan 100 mg : 1 cp/j",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ],
+    "references_disponibles": "ESH23 PDF p. 56 (hyponatrémie associée aux thiazidiques) ; p. 71 (surveiller électrolytes sous diurétiques).",
+    "analyse_critique": "Na 127 mmol/L avec nausées/fatigue : il faut prioriser évaluation clinique rapide, cinétique, volémie, osmolarités et modalités sûres de correction, plutôt qu’une simple ordonnance « après » ambulatoire. La suppression HCTZ est plausible mais ne suffit pas.",
+    "action_avant_validation": "Transformer en cas de triage/urgence avec décision non limitée à l’ordonnance, ou supprimer de la batterie ordonnances simples."
+  },
+  {
+    "patient_id": 29,
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Atorvastatine 20 mg : 1 cp le soir",
+      "Insuline glargine U100 : 10 unités SC 1 fois/j à heure fixe, avec éducation et protocole personnalisé de titration"
+    ],
+    "references_disponibles": "HAS24 PDF p. 24–25, recommandation R.87 (basale en ambulatoire avec éducation et autosurveillance) ; SFD25 PDF p. 23–25 (mise en route insulinothérapie).",
+    "analyse_critique": "Syndrome catabolique + HbA1c 11,8 % : initiation d’insuline est un axe pertinent après exclusion de crise aiguë. La dose fixe 10 unités sans protocole de titration écrit, évaluation sécurité et réévaluation rapprochée ne suffit pas comme référence.",
+    "action_avant_validation": "Compléter les données (signes de gravité, contexte social, sécurité des injections), schéma de titration validé et accès au suivi."
+  },
+  {
+    "patient_id": 30,
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Empagliflozine 10 mg : 1 cp/j",
+      "Losartan 50 mg : 1 cp/j",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ],
+    "references_disponibles": "HAS24 PDF p. 17–23 (individualisation et thérapeutique) ; SFD25 PDF p. 5–6 (réévaluation, éviter empilement systématique).",
+    "analyse_critique": "Un bon contrôle négatif : pas d’ajout/arrêt automatique si objectifs atteints, tolérance et indications vérifiées. Pas de récompense au simple nombre de modifications.",
+    "action_avant_validation": "Conserver comme cas « pas de modification » avec justification attendue."
+  }
+]

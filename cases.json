@@ -1,0 +1,317 @@
+[
+  {
+    "patient_id": 1,
+    "contexte": "Femme, 58 ans, 94 kg, IMC 34. DT2 depuis 9 ans. Pas de maladie CV, IC ou MRC connue. Préfère éviter les hypoglycémies. Pas de grossesse envisagée.",
+    "constantes_biologie": "HbA1c 8,8 % (objectif individualisé proposé < 7 %), DFG 82 ; RAC 12 mg/g ; LDL 0,74 g/L ; PA 128/78 ; K 4,1.",
+    "ordonnance": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ]
+  },
+  {
+    "patient_id": 2,
+    "contexte": "Homme, 63 ans, DT2 depuis 12 ans, HTA, MRC G3a A3 confirmée sur deux prélèvements. Aucune intolérance connue aux IEC.",
+    "constantes_biologie": "PA moyenne domicile 146/90 ; HbA1c 7,4 % ; DFG 52 ; RAC 650 mg/g ; K 4,3 ; LDL 0,68 g/L.",
+    "ordonnance": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Amlodipine 5 mg : 1 cp/j",
+      "Atorvastatine 40 mg : 1 cp le soir"
+    ]
+  },
+  {
+    "patient_id": 3,
+    "contexte": "Homme, 70 ans, DT2, insuffisance cardiaque stable FEVG 32 %, NYHA II, suivi cardiologique. Pas d’hypotension, pas de déshydratation.",
+    "constantes_biologie": "PA 124/76 ; FC 64 ; DFG 58 ; K 4,3 ; HbA1c 7,2 % ; poids stable.",
+    "ordonnance": [
+      "Metformine 500 mg : 1 cp matin et soir",
+      "Ramipril 5 mg : 1 cp/j",
+      "Bisoprolol 5 mg : 1 cp/j",
+      "Furosémide 40 mg : 1 cp le matin",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ]
+  },
+  {
+    "patient_id": 4,
+    "contexte": "Homme, 66 ans, DT2 et infarctus il y a 4 ans, sans angor actuel. Observance confirmée, aucune myalgie.",
+    "constantes_biologie": "LDL 1,05 g/L malgré traitement stable ; HbA1c 7,0 % ; DFG 85 ; PA 122/76 ; bilan hépatique normal.",
+    "ordonnance": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Atorvastatine 20 mg : 1 cp le soir",
+      "Aspirine 75 mg : 1 cp/j",
+      "Ramipril 5 mg : 1 cp/j"
+    ]
+  },
+  {
+    "patient_id": 5,
+    "contexte": "Femme, 82 ans, DT2, vit seule, fragilité modérée, repas parfois irréguliers ; sueurs/tremblements avec glycémies capillaires 0,55–0,65 g/L deux fois/semaine.",
+    "constantes_biologie": "HbA1c 6,2 % ; DFG 48 ; PA 130/74 ; K 4,2.",
+    "ordonnance": [
+      "Metformine 500 mg : 1 cp matin et soir",
+      "Gliclazide LP 60 mg : 1 cp le matin",
+      "Pravastatine 20 mg : 1 cp le soir"
+    ]
+  },
+  {
+    "patient_id": 6,
+    "contexte": "Homme, 57 ans, DT2 sans complication, HTA confirmée par automesure après 3 semaines, bonne observance.",
+    "constantes_biologie": "Moyenne PA 155/94 ; K 4,1 ; DFG 90 ; RAC 9 mg/g ; HbA1c 6,9 %.",
+    "ordonnance": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Losartan 50 mg : 1 cp/j",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ]
+  },
+  {
+    "patient_id": 7,
+    "contexte": "Femme, 61 ans, IMC 36, DT2 depuis 8 ans, HbA1c persistante élevée ; souhaite un traitement favorisant la perte pondérale.",
+    "constantes_biologie": "HbA1c 8,4 % ; DFG 78 ; RAC 14 mg/g ; PA 126/80.",
+    "ordonnance": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Sitagliptine 100 mg : 1 cp/j",
+      "Rosuvastatine 10 mg : 1 cp/j"
+    ]
+  },
+  {
+    "patient_id": 8,
+    "contexte": "Homme, 75 ans, DT2, MRC G4 stable, hypoglycémies sous sulfamide, apports alimentaires irréguliers.",
+    "constantes_biologie": "DFG confirmé 27 ; K 4,7 ; HbA1c 7,5 % ; PA 128/70 ; glycémies 0,60 g/L fréquentes.",
+    "ordonnance": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Glimépiride 4 mg : 1 cp le matin",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ]
+  },
+  {
+    "patient_id": 9,
+    "contexte": "Femme, 60 ans, DT2 depuis 7 ans, sans antécédent cardiovasculaire, non-fumeuse, pas de contreindication aux statines.",
+    "constantes_biologie": "LDL 1,26 g/L ; DFG 80 ; RAC 8 mg/g ; HbA1c 7,2 % ; PA 120/76.",
+    "ordonnance": [
+      "Metformine 500 mg : 1 cp matin et soir",
+      "Losartan 50 mg : 1 cp/j"
+    ]
+  },
+  {
+    "patient_id": 10,
+    "contexte": "Homme, 72 ans, DT2 et FA permanente non valvulaire. Pas d’infarctus, pas de stent, pas d’AOMI, pas de SCA récent. Aspirine ajoutée anciennement sans indication retrouvée.",
+    "constantes_biologie": "Hb 13,6 g/dL ; DFG 76 ; poids 82 kg ; PA 132/78 ; aucun saignement.",
+    "ordonnance": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Apixaban 5 mg : 1 cp matin et soir",
+      "Aspirine 75 mg : 1 cp/j",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ]
+  },
+  {
+    "patient_id": 11,
+    "contexte": "Homme, 65 ans, DT2, MRC G3b, douleurs de gonarthrose depuis 2 semaines. A pris de l’ibuprofène prescrit par un autre intervenant.",
+    "constantes_biologie": "DFG 35 (stable à 38 précédemment) ; K 4,8 ; PA 128/76 ; HbA1c 7,1 %.",
+    "ordonnance": [
+      "Metformine 500 mg : 1 cp/j",
+      "Ramipril 5 mg : 1 cp/j",
+      "Furosémide 20 mg : 1 cp le matin",
+      "Atorvastatine 20 mg : 1 cp le soir",
+      "Ibuprofène 400 mg : 1 cp 3 fois/j"
+    ]
+  },
+  {
+    "patient_id": 12,
+    "contexte": "Femme, 69 ans, DT2 et HTA ; vertiges au lever depuis 1 mois, sans signe de congestion.",
+    "constantes_biologie": "PA couchée 102/62 ; debout 85/55 après 1 min ; DFG 58 ; K 4,0 ; Na 138.",
+    "ordonnance": [
+      "Metformine 500 mg : 1 cp matin et soir",
+      "Losartan 100 mg : 1 cp/j",
+      "Amlodipine 10 mg : 1 cp/j",
+      "Indapamide LP 1,5 mg : 1 cp le matin",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ]
+  },
+  {
+    "patient_id": 13,
+    "contexte": "Homme, 59 ans, DT2, neuropathie douloureuse, MRC G4 ; somnolence diurne et chutes depuis majoration de prégabaline.",
+    "constantes_biologie": "DFG 22 ; PA 130/76 ; HbA1c 7,4 %.",
+    "ordonnance": [
+      "Metformine : absente",
+      "Prégabaline 75 mg : 1 gélule matin et soir",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ]
+  },
+  {
+    "patient_id": 14,
+    "contexte": "Femme, 78 ans, DT2 stable ; oméprazole initialement prescrit pour dyspepsie il y a 18 mois, actuellement asymptomatique. Pas d’ulcère, Barrett, saignement, AINS chronique ni antiagrégant.",
+    "constantes_biologie": "HbA1c 7,3 % ; DFG 67 ; PA 124/70 ; Hb 13 g/dL.",
+    "ordonnance": [
+      "Metformine 500 mg : 1 cp matin et soir",
+      "Atorvastatine 20 mg : 1 cp le soir",
+      "Oméprazole 20 mg : 1 gélule matin et soir"
+    ]
+  },
+  {
+    "patient_id": 15,
+    "contexte": "Homme, 62 ans, DT2, IC symptomatique à FEVG 35 % sous suivi cardiologique ; œdèmes malléolaires.",
+    "constantes_biologie": "HbA1c 8,1 % ; DFG 70 ; PA 118/74 ; K 4,4.",
+    "ordonnance": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Pioglitazone 30 mg : 1 cp/j",
+      "Ramipril 5 mg : 1 cp/j",
+      "Bisoprolol 5 mg : 1 cp/j",
+      "Furosémide 40 mg : 1 cp le matin"
+    ]
+  },
+  {
+    "patient_id": 16,
+    "contexte": "Femme, 54 ans, DT2, trois candidoses vulvovaginales symptomatiques documentées depuis l’introduction de l’empagliflozine. Absence de MRC, IC ou maladie CV. Souhaite changer.",
+    "constantes_biologie": "HbA1c 7,9 % ; DFG 90 ; RAC 7 mg/g ; IMC 31.",
+    "ordonnance": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Empagliflozine 10 mg : 1 cp/j",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ]
+  },
+  {
+    "patient_id": 17,
+    "contexte": "Homme, 64 ans, DT2, HTA, goutte avec trois crises/an depuis introduction hydrochlorothiazide. Absence d’IC ou d’œdèmes.",
+    "constantes_biologie": "PA domicile 138/84 ; DFG 75 ; K 4,0 ; uricémie 490 µmol/L.",
+    "ordonnance": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Losartan 50 mg : 1 cp/j",
+      "Hydrochlorothiazide 25 mg : 1 cp le matin",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ]
+  },
+  {
+    "patient_id": 18,
+    "contexte": "Homme, 68 ans, DT2 et infarctus avec stent il y a 5 ans ; aucun symptôme actuel, pas de saignement. Bonne observance, suivi cardio régulier.",
+    "constantes_biologie": "HbA1c 6,9 % ; PA 126/76 ; LDL 0,44 g/L ; DFG 78 ; K 4,3 ; RAC 12 mg/g.",
+    "ordonnance": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Empagliflozine 10 mg : 1 cp/j",
+      "Atorvastatine 80 mg : 1 cp le soir",
+      "Aspirine 75 mg : 1 cp/j",
+      "Ramipril 5 mg : 1 cp/j"
+    ]
+  },
+  {
+    "patient_id": 19,
+    "contexte": "Femme, 74 ans, DT2, insulinothérapie basale depuis 4 ans ; glycémies nocturnes répétées < 0,70 g/L, parfois 0,55 g/L ; pas d’infection récente.",
+    "constantes_biologie": "HbA1c 6,6 % ; glycémie au réveil souvent 0,75 g/L ; DFG 60 ; poids 72 kg.",
+    "ordonnance": [
+      "Metformine 500 mg : 1 cp matin et soir",
+      "Insuline glargine U100 : 34 unités SC au coucher",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ]
+  },
+  {
+    "patient_id": 20,
+    "contexte": "Homme, 56 ans, DT2 et HTA confirmée à domicile, bonne observance, pas d’œdème.",
+    "constantes_biologie": "PA moyenne 145/92 ; K 4,5 ; DFG 75 ; HbA1c 7,0 %.",
+    "ordonnance": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Ramipril 10 mg : 1 cp/j",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ]
+  },
+  {
+    "patient_id": 21,
+    "contexte": "Femme, 60 ans, DT2, MRC G2 A2 avec RAC persistant. Traitement actuel bien toléré ; pas d’infections génitales répétées.",
+    "constantes_biologie": "DFG 65 ; RAC 150 mg/g confirmé ; K 4,4 ; HbA1c 7,0 % ; PA 126/76.",
+    "ordonnance": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Losartan 100 mg : 1 cp/j",
+      "Atorvastatine 40 mg : 1 cp le soir"
+    ]
+  },
+  {
+    "patient_id": 22,
+    "contexte": "Femme, 73 ans, DT2 équilibré, trois chutes nocturnes sans fracture en 6 mois, prend du zolpidem tous les soirs depuis 3 ans. Pas d’autre sédatif ; souhaite arrêter.",
+    "constantes_biologie": "HbA1c 7,2 % ; DFG 70 ; PA 128/76 ; score cognitif sans trouble majeur.",
+    "ordonnance": [
+      "Metformine 500 mg : 1 cp matin et soir",
+      "Atorvastatine 20 mg : 1 cp le soir",
+      "Zolpidem 10 mg : 1 cp au coucher"
+    ]
+  },
+  {
+    "patient_id": 23,
+    "contexte": "Homme, 59 ans, DT2 depuis 6 ans, IMC 30, observance confirmée, ne souhaite pas d’injection ; sans IC/MRC/ASCVD.",
+    "constantes_biologie": "HbA1c 9,1 % répétée ; DFG 88 ; RAC 9 mg/g ; PA 122/76 ; pas de symptômes cataboliques.",
+    "ordonnance": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ]
+  },
+  {
+    "patient_id": 24,
+    "contexte": "Femme, 63 ans, DT2, plusieurs hypoglycémies symptomatiques après renouvellements par deux prescripteurs.",
+    "constantes_biologie": "HbA1c 6,4 % ; DFG 74 ; glycémies capillaires 0,52–0,65 g/L ; PA 128/76.",
+    "ordonnance": [
+      "Metformine 850 mg : 1 cp matin et soir",
+      "Glibenclamide 5 mg : 1 cp le matin",
+      "Gliclazide LP 30 mg : 1 cp le matin",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ]
+  },
+  {
+    "patient_id": 25,
+    "contexte": "Homme, 67 ans, DT2 et coronaropathie avérée, très bonne observance de l’atorvastatine 80 mg depuis 5 mois ; pas d’intolérance.",
+    "constantes_biologie": "LDL 0,87 g/L ; DFG 81 ; HbA1c 7,1 % ; bilan hépatique normal.",
+    "ordonnance": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Atorvastatine 80 mg : 1 cp le soir",
+      "Aspirine 75 mg : 1 cp/j",
+      "Ramipril 5 mg : 1 cp/j"
+    ]
+  },
+  {
+    "patient_id": 26,
+    "contexte": "Femme, 65 ans, DT2, HTA confirmée en MAPA ; observance vérifiée, excès de sel exploré, pas d’AINS, pas de suspicion clinique de cause secondaire évidente.",
+    "constantes_biologie": "PA MAPA diurne 152/91 ; K 4,1 ; DFG 68 ; Na 139.",
+    "ordonnance": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Ramipril 10 mg : 1 cp/j",
+      "Amlodipine 10 mg : 1 cp/j",
+      "Indapamide LP 1,5 mg : 1 cp le matin",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ]
+  },
+  {
+    "patient_id": 27,
+    "contexte": "Homme, 77 ans, DT2 ; furosémide instauré pour œdème transitoire il y a 18 mois, aucun diagnostic d’IC, pas de congestion ni d’œdèmes à l’examen, hypotension orthostatique légère.",
+    "constantes_biologie": "PA 108/65 ; PA debout 96/60 ; DFG 66 ; K 3,5 ; poids stable.",
+    "ordonnance": [
+      "Metformine 500 mg : 1 cp matin et soir",
+      "Furosémide 40 mg : 1 cp le matin",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ]
+  },
+  {
+    "patient_id": 28,
+    "contexte": "Femme, 64 ans, DT2, HTA, fatigue et nausées modérées depuis 5 jours, pas de confusion/convulsion.",
+    "constantes_biologie": "Na 127 mmol/L (140 trois mois plus tôt) ; K 3,7 ; DFG 62 ; PA 126/74 ; glycémie 1,3 g/L.",
+    "ordonnance": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Losartan 100 mg : 1 cp/j",
+      "Hydrochlorothiazide 25 mg : 1 cp le matin",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ]
+  },
+  {
+    "patient_id": 29,
+    "contexte": "Homme, 61 ans, DT2, polyurie, polydipsie, perte de 6 kg en 2 mois. Conscient, stable hémodynamiquement, examen clinique sans signe de déshydratation sévère.",
+    "constantes_biologie": "HbA1c 11,8 % ; glycémie veineuse 3,15 g/L ; cétonémie < 0,3 mmol/L ; DFG 84 ; ionogramme et bicarbonates normaux.",
+    "ordonnance": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ]
+  },
+  {
+    "patient_id": 30,
+    "contexte": "Femme, 66 ans, DT2 depuis 10 ans, HTA bien contrôlée, pas d’IC ni d’ASCVD, autonome, pas d’effets indésirables ; bonne observance.",
+    "constantes_biologie": "HbA1c 6,9 % (objectif 7 %) ; DFG 79 ; RAC 8 mg/g ; LDL 0,54 g/L ; PA domicile 126/78 ; K 4,2.",
+    "ordonnance": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Empagliflozine 10 mg : 1 cp/j",
+      "Losartan 50 mg : 1 cp/j",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ]
+  }
+]
