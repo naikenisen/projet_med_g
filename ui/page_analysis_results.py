@@ -1,4 +1,4 @@
-# "Résultats d'analyse" page: indicators, analysis launch and patient list.
+# "Résultats d'analyse" page: analysis launch and list of the day's cases.
 
 import html
 from dataclasses import dataclass, field
@@ -9,7 +9,7 @@ import main
 from kbs import load_cases
 from ui import page_patient_result
 from ui.common import case_id
-from ui.page_patient_result import STATUS_LABELS, open_patient, status
+from ui.page_patient_result import open_patient, status
 
 
 def render_page():
@@ -24,12 +24,12 @@ def render_page():
     else:
         st.session_state.open_patient = None
         _render_overview(state)
-        _render_filters(state)
+        _render_filters()
         _render_list(state, shown)
 
 
 # Records needing an action come first
-STATUS_ORDER = {"intervention": 0, "verification": 1, "monitoring": 2, "error": 3, "not_analysed": 4, "validation": 5}
+STATUS_ORDER = {"modified": 0, "error": 1, "not_analysed": 2, "unchanged": 3}
 
 
 # Page state, rebuilt from the files on every run
@@ -40,8 +40,6 @@ class ResultsState:
     results: dict = field(default_factory=dict)
     # {patient id: status code}
     statuses: dict = field(default_factory=dict)
-    # {status code: number of records}
-    counts: dict = field(default_factory=dict)
     # Records needing an action come first
     sorted_patients: list = field(default_factory=list)
 
@@ -54,17 +52,16 @@ class ResultsState:
 def build_state():
     patients = load_cases()
     results = main.load_results()
-    statuses = {case_id(r): status(results.get(case_id(r)))[0] for r in patients}
-    counts = {code: list(statuses.values()).count(code) for code in STATUS_LABELS}
+    statuses = {case_id(r): status(r, results.get(case_id(r)))[0] for r in patients}
     sorted_patients = sorted(patients, key=lambda r: STATUS_ORDER[statuses[case_id(r)]])
-    return ResultsState(patients, results, statuses, counts, sorted_patients)
+    return ResultsState(patients, results, statuses, sorted_patients)
 
 
 def _render_overview(state):
     title_column, action_column = st.columns([3, 1], vertical_alignment="center")
     title_column.markdown(
         '<p class="page-title">Analyse des prescriptions</p>'
-        '<p class="page-subtitle">Knowledge-Based System (KBS), référentiels et modèle de langage</p>',
+        '<p class="page-subtitle">Médecin généraliste assisté par un Knowledge-Based System (KBS), des référentiels et un modèle de langage</p>',
         unsafe_allow_html=True,
     )
     run = action_column.button(
@@ -75,29 +72,9 @@ def _render_overview(state):
         use_container_width=True,
         help="Analyse uniquement les dossiers non analysés ou en erreur",
     )
-    _indicators(state)
 
     if run:
         _run_analysis(state)
-
-
-def _indicators(state):
-    counts = state.counts
-    st.markdown(
-        f"""
-    <div class="indicators">
-      <div class="indicator"><div class="value">{len(state.patients)}</div><div class="name">Dossiers</div></div>
-      <div class="indicator"><div class="value">{len(state.patients) - counts["not_analysed"]}</div><div class="name">Analysés</div></div>
-      <div class="indicator orange"><div class="value">{counts["intervention"]}</div><div class="name">Interventions</div></div>
-      <div class="indicator purple"><div class="value">{counts["verification"]}</div><div class="name">Vérifications</div></div>
-      <div class="indicator blue"><div class="value">{counts["monitoring"]}</div><div class="name">Surveillances</div></div>
-      <div class="indicator green"><div class="value">{counts["validation"]}</div><div class="name">Validés</div></div>
-      <div class="indicator red"><div class="value">{counts["error"]}</div><div class="name">Erreurs</div></div>
-      <div class="indicator"><div class="value">{counts["not_analysed"]}</div><div class="name">Non analysés</div></div>
-    </div>
-    """,
-        unsafe_allow_html=True,
-    )
 
 
 def _run_analysis(state):
@@ -117,10 +94,8 @@ def _run_analysis(state):
 # Filter code: (label, statuses shown; None = all)
 FILTERS = {
     "all": ("Tous", None),
-    "intervention": ("Interventions", {"intervention"}),
-    "verification": ("Vérifications", {"verification"}),
-    "monitoring": ("Surveillances", {"monitoring"}),
-    "validation": ("Validés", {"validation"}),
+    "modified": ("Modifiées", {"modified"}),
+    "unchanged": ("Inchangées", {"unchanged"}),
     "others": ("Non analysés / erreurs", {"not_analysed", "error"}),
 }
 
@@ -140,13 +115,9 @@ def filtered_patients(state):
     ]
 
 
-def _render_filters(state):
-    def filter_label(code):
-        name, codes = FILTERS[code]
-        return name if codes is None else f"{name} ({sum(state.counts[c] for c in codes)})"
-
+def _render_filters():
     filter_column, search_column = st.columns([3, 1], vertical_alignment="bottom")
-    filter_column.radio("Filtre", list(FILTERS), format_func=filter_label, horizontal=True,
+    filter_column.radio("Filtre", list(FILTERS), format_func=lambda code: FILTERS[code][0], horizontal=True,
                         label_visibility="collapsed", key="filter")
     search_column.text_input("Recherche", placeholder="Numéro du cas ou médicament",
                              label_visibility="collapsed", key="search")
@@ -172,7 +143,7 @@ def _render_list(state, shown):
 def _patient_row(state, record):
     patient_id = case_id(record)
     result = state.results.get(patient_id) or {}
-    code, state_label = status(state.results.get(patient_id))
+    code, state_label = status(record, state.results.get(patient_id))
     cells = [
         f"<b>{html.escape(patient_id)}</b>",
         f'<span class="status {code}">{html.escape(state_label)}</span>',

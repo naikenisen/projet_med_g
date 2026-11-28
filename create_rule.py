@@ -1,4 +1,4 @@
-# Drafts a personalized CLIPS rule with the LLM from a pharmacist request, checks it and saves it in personalized_rules.clp.
+# Drafts a personalized CLIPS rule with the LLM from a user request, checks it and saves it in personalized_rules.clp.
 
 import argparse
 import json
@@ -65,7 +65,7 @@ def add_personalized_rule(rule):
     return save_personalized_rules(load_personalized_rules() + [rule])
 
 
-RULE_PROMPT = """You are a clinical pharmacist and a CLIPS expert. Translate the pharmacist's request into a CLIPS rule
+RULE_PROMPT = """You are a general practitioner and a CLIPS expert. Translate the user's request into a CLIPS rule
 for the Knowledge-Based System (KBS) that analyses prescriptions.
 Reply only with a JSON object: {"clips": "<CLIPS code>"}, or {"error": "short explanation"} if the request
 cannot be expressed with the facts below. The KBS only knows the drugs: no patient data, no dosage regimen.

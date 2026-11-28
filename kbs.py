@@ -19,8 +19,9 @@ BASE_FILE = os.path.join(KBS_FOLDER, "base.clp")
 GENERIC_RULES_FILE = os.path.join(KBS_FOLDER, "generic_rules.clp")
 # Hospital-specific rules, written by the LLM
 PERSONALIZED_RULES_FILE = os.path.join(KBS_FOLDER, "personalized_rules.clp")
-# Situations in which the pharmacists often make an IP ("Patient à risque" alerts)
-STATISTICAL_RULES_FILE = os.path.join(KBS_FOLDER, "statistical_rules.clp")
+
+# Common names of the prescriptions -> name used by the Thesaurus
+DRUG_SYNONYMS = {"aspirine": "acetylsalicylique"}
 
 
 def read_file(path):
@@ -58,7 +59,9 @@ def assert_prescription(env, record):
     for line, prescription in enumerate(record["ordonnance"]):
         label = drug_label(prescription)
         env.find_template("treatment").assert_fact(line=line, label=label, name=drug_name(prescription))
-        for words in word_sequences(label):
+        drugs = word_sequences(label)
+        drugs |= {DRUG_SYNONYMS[words] for words in drugs if words in DRUG_SYNONYMS}
+        for words in drugs:
             env.find_template("prescribed").assert_fact(line=line, drug=words)
 
 
@@ -82,7 +85,6 @@ def create_environment(rules=""):
 def kbs_environment():
     env = create_environment(read_file(PERSONALIZED_RULES_FILE))
     env.load(GENERIC_RULES_FILE)
-    env.load(STATISTICAL_RULES_FILE)
     return env
 
 

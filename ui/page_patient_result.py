@@ -1,25 +1,23 @@
-# Clinical case opened from the list: the case on top, the model output and its sources below.
+# Clinical case opened from the list: the case on top, then the model output (with its score) next to the ground truth.
 
 import html
+import json
+import os
 
 import streamlit as st
 
+from kbs import PROJECT_FOLDER
 from rcp import read_dosage
 from ui.common import case_id, label
 from ui.page_rag_documents import open_document
 
-# Decision of generation.py: most severe point type
-DECISION_LABELS = {
-    "intervention": "INTERVENTION PROPOSÉE",
-    "verification": "VÉRIFICATION PROPOSÉE",
-    "monitoring": "SURVEILLANCE PROPOSÉE",
-    "validation": "PRESCRIPTION VALIDÉE",
-}
+GROUND_TRUTH_FILE = os.path.join(PROJECT_FOLDER, "ground_truth.json")
+# Doctor's answers: score of each analysis out of 10, e.g. {"10": 7}
+VALIDATION_FILE = os.path.join(PROJECT_FOLDER, "validation.json")
+
 STATUS_LABELS = {
-    "intervention": "Intervention proposée",
-    "verification": "Vérification proposée",
-    "monitoring": "Surveillance proposée",
-    "validation": "Validé",
+    "modified": "Ordonnance modifiée",
+    "unchanged": "Ordonnance inchangée",
     "error": "Erreur d'analyse",
     "not_analysed": "Non analysé",
 }
@@ -29,10 +27,14 @@ STATUS_LABELS = {
 def render_page(records, results):
     patient_id = st.session_state.open_patient
     position = next(i for i, r in enumerate(records) if case_id(r) == patient_id)
-    result = results.get(patient_id)
+    record, result = records[position], results.get(patient_id)
     _navigation_bar(records, position, result)
-    _case_frame(records[position], result)
-    _output_frame(result, patient_id)
+    _case_frame(record, result)
+    model_column, truth_column = st.columns(2, gap="medium")
+    with model_column:
+        _output_frame(record, result)
+    with truth_column:
+        _ground_truth_frame(record)
 
 
 def open_patient(patient_id):
@@ -44,18 +46,18 @@ def close_patient():
 
 
 # (code, label) of a case status
-def status(result):
+def status(record, result):
     if result is None:
         code = "not_analysed"
     elif "error" in result:
         code = "error"
     else:
-        code = result["decision"]
+        code = "unchanged" if result["ordonnance_apres"] == record["ordonnance"] else "modified"
     return code, STATUS_LABELS[code]
 
 
 def _navigation_bar(records, position, result):
-    code, state_label = status(result)
+    code, state_label = status(records[position], result)
     back_column, title_column, previous_column, position_column, next_column = st.columns(
         [1.3, 4.6, 1, 0.7, 1], vertical_alignment="center"
     )
@@ -75,24 +77,31 @@ def _navigation_bar(records, position, result):
                            use_container_width=True)
 
 
-# Lines the model proposes to modify are shown in red
-def _case_frame(record, result):
-    to_modify = {n for point in (result or {}).get("points", []) for n in point.get("lines_to_modify", [])}
-    lines = "".join(
-        f'<li class="{"to-modify" if number in to_modify else ""}"><b>L{number}</b> {html.escape(line)}</li>'
-        for number, line in enumerate(record["ordonnance"], start=1)
+# Prescription as an HTML list; the highlighted lines get css_class
+def prescription_list(lines, highlighted, css_class):
+    items = "".join(
+        f'<li class="{css_class if line in highlighted else ""}">{html.escape(line)}</li>' for line in lines
     )
+    return f'<ul class="prescription">{items}</ul>'
+
+
+# Lines missing from the prescription after review are struck through in red
+def _case_frame(record, result):
+    after = (result or {}).get("ordonnance_apres", record["ordonnance"])
+    removed = [line for line in record["ordonnance"] if line not in after]
     with st.container(border=True):
         label("Cas clinique")
         st.markdown(
             f'<p class="case-field"><b>Contexte :</b> {html.escape(record["contexte"])}</p>'
             f'<p class="case-field"><b>Constantes et biologie :</b> {html.escape(record["constantes_biologie"])}</p>'
-            f'<p class="case-field"><b>Ordonnance :</b></p><ul class="prescription">{lines}</ul>',
+            f'<p class="case-field"><b>Ordonnance :</b></p>'
+            + prescription_list(record["ordonnance"], removed, "removed"),
             unsafe_allow_html=True,
         )
 
 
-def _output_frame(result, patient_id):
+# New or modified lines of the prescription after review are in green
+def _output_frame(record, result):
     with st.container(border=True):
         label("Sortie du modèle")
         if result is None:
@@ -104,27 +113,68 @@ def _output_frame(result, patient_id):
             st.code(result["error"], language=None)
             return
 
-        code = result["decision"]
-        st.markdown(f'<div class="decision {code}">{DECISION_LABELS[code]}</div>', unsafe_allow_html=True)
-        for number, point in enumerate(result["points"]):
-            _point(point, key=f"point-{patient_id}-{number}")
-        if result.get("reasoning"):
-            with st.expander("Raisonnement du modèle"):
-                st.write(result["reasoning"])
-        st.markdown(f'<div class="muted">Analysé le {result["date"]}</div>', unsafe_allow_html=True)
-
-
-# Opinion point in a frame (CSS st-key-frame-<type>), followed by its sources
-def _point(point, key):
-    with st.container(key=f"frame-{point['type']}-{key}"):
-        st.markdown(f'<p class="point {point["type"]}">{html.escape(point["text"])}</p>', unsafe_allow_html=True)
+        added = [line for line in result["ordonnance_apres"] if line not in record["ordonnance"]]
+        st.markdown(
+            '<p class="case-field"><b>Ordonnance après révision :</b></p>'
+            + prescription_list(result["ordonnance_apres"], added, "added")
+            + f'<p class="case-field"><b>Analyse critique :</b> {html.escape(result["analyse_critique"])}</p>',
+            unsafe_allow_html=True,
+        )
         with st.container(horizontal=True, gap="small", vertical_alignment="center"):
             st.markdown('<span class="sources-title">Sources</span>', unsafe_allow_html=True)
-            if not point["sources"]:
+            if not result["sources"]:
                 st.markdown('<span class="llm-source">connaissances du modèle uniquement</span>',
                             unsafe_allow_html=True)
-            for number, source in enumerate(point["sources"]):
-                _source_button(source, key=f"{key}-{number}")
+            for number, source in enumerate(result["sources"]):
+                _source_button(source, key=f"source-{case_id(record)}-{number}")
+        st.markdown(f'<div class="muted">Analysé le {result["date"]}</div>', unsafe_allow_html=True)
+        _score(case_id(record))
+
+
+def read_json(path):
+    if not os.path.exists(path):
+        return {}
+    with open(path, encoding="utf-8") as file:
+        return json.load(file)
+
+
+# Selecting the same score again unselects it and removes the score
+def save_score(patient_id):
+    scores = read_json(VALIDATION_FILE)
+    score = st.session_state[f"score-{patient_id}"]
+    if score is None:
+        scores.pop(patient_id, None)
+    else:
+        scores[patient_id] = score
+    with open(VALIDATION_FILE, "w", encoding="utf-8") as file:
+        json.dump(scores, file, ensure_ascii=False, indent=2)
+
+
+def _score(patient_id):
+    st.segmented_control(
+        "Qualité de l'analyse (sur 10)", list(range(11)), default=read_json(VALIDATION_FILE).get(patient_id),
+        key=f"score-{patient_id}", on_change=save_score, args=(patient_id,),
+    )
+
+
+# Expected answer of ground_truth.json; lines added or modified compared with the case are in green
+def _ground_truth_frame(record):
+    truths = {str(truth["patient_id"]): truth for truth in read_json(GROUND_TRUTH_FILE)}
+    truth = truths.get(case_id(record))
+    with st.container(border=True):
+        label("Vérité terrain")
+        if truth is None:
+            st.info("Pas de vérité terrain pour ce cas.")
+            return
+        added = [line for line in truth["ordonnance_apres"] if line not in record["ordonnance"]]
+        st.markdown(
+            '<p class="case-field"><b>Ordonnance après révision :</b></p>'
+            + prescription_list(truth["ordonnance_apres"], added, "added")
+            + f'<p class="case-field"><b>Références :</b> {html.escape(truth["references_disponibles"])}</p>'
+            + f'<p class="case-field"><b>Analyse critique :</b> {html.escape(truth["analyse_critique"])}</p>'
+            + f'<p class="case-field"><b>Action avant validation :</b> {html.escape(truth["action_avant_validation"])}</p>',
+            unsafe_allow_html=True,
+        )
 
 
 def _source_button(source, key):

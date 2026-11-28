@@ -19,7 +19,7 @@
 
 ; ---------- Facts deduced by the rules ----------
 
-; Alert for the pharmacist, with the prescription lines involved
+; Alert for the prescriber, with the prescription lines involved
 (deftemplate alert
   (slot message)
   (multislot lines))

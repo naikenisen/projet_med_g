@@ -1,0 +1,1196 @@
+{
+  "1": {
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Atorvastatine 20 mg : 1 cp le soir",
+      "Sémaglutide 1 mg : 1 injection hebdomadaire"
+    ],
+    "analyse_critique": "L’HbA1c à 8,8 % sur metformine 2000 mg/j nécessite une intensification thérapeutique [01_HAS_2024_Strategie_therapeutique_du_DT2.pdf, p. 19]. Compte tenu de l’obésité (IMC 34) et de la préférence du patient pour éviter les hypoglycémies, l’ajout d’un agoniste des récepteurs du GLP-1 (ex. sémaglutide) est indiqué pour son efficacité hypoglycémiante, son effet sur le poids et son faible risque d’hypoglycémie [02_SFD_2025_Traitement_de_l_hyperglycemie.pdf, p. 22]. La metformine est maintenue à 2000 mg/j, dose adaptée et sécuritaire pour un DFG de 82 mL/min (seuil maximal 3000 mg/j) [RCP METFORMINE EG 500 mg, comprimé pelliculé]. L’atorvastatine 20 mg est poursuivie car l’objectif de LDL-C < 1 g/L pour la prévention primaire chez le diabétique est déjà atteint à 0,74 g/L [09_Consensus_2026_Dyslipidemies.pdf, p. 19]. Un contrôle de l’HbA1c et du poids à 3 mois, ainsi qu’une surveillance de la fonction rénale tous les 3 à 6 mois et de la tolérance digestive du nouveau traitement, sont recommandés [RCP METFORMINE EG 500 mg, comprimé pelliculé ; 02_SFD_2025_Traitement_de_l_hyperglycemie.pdf, p. 22].",
+    "sources": [
+      {
+        "type": "document",
+        "source": "01_HAS_2024_Strategie_therapeutique_du_DT2.pdf",
+        "page": 19
+      },
+      {
+        "type": "document",
+        "source": "02_SFD_2025_Traitement_de_l_hyperglycemie.pdf",
+        "page": 22
+      },
+      {
+        "type": "rcp",
+        "source": "65501475_metformine_eg_500_mg_comprime_pellicule.md",
+        "name": "METFORMINE EG 500 mg, comprimé pelliculé"
+      },
+      {
+        "type": "document",
+        "source": "09_Consensus_2026_Dyslipidemies.pdf",
+        "page": 19
+      }
+    ],
+    "alerts": [],
+    "date": "28/11/2026 15:56"
+  },
+  "2": {
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Amlodipine 5 mg : 1 cp/j",
+      "Atorvastatine 40 mg : 1 cp le soir",
+      "Ramipril 5 mg : 1 cp/j",
+      "Dapagliflozine 10 mg : 1 cp/j"
+    ],
+    "analyse_critique": "La tension artérielle reste élevée (146/90 mmHg) en présence d’une maladie rénale chronique albuminurique (A3), ce qui impose l’ajout d’un inhibiteur de l’enzyme de conversion en première intention pour sa néphroprotection et son effet antihypertenseur [03_HAS_2025_Parcours_de_soins_DT2.pdf, p. 46]. La présence d’une MRC G3a A3 justifie l’ajout d’un inhibiteur des SGLT2 (dapagliflozine) pour ralentir la progression de l’insuffisance rénale, indépendamment de l’HbA1c, conformément aux recommandations HAS 2024 [01_HAS_2024_Strategie_therapeutique_du_DT2.pdf, p. 21]. La metformine est maintenue à 2 000 mg/j, dose maximale autorisée pour un DFG compris entre 45 et 59 mL/min/1,73 m² [RCP METFORMINE EG 500 mg, comprimé pelliculé ; 06_KDIGO_2022_Diabete_et_MRC.pdf, p. 82] ; un contrôle de la fonction rénale tous les 3 à 6 mois est indispensable, avec une réduction posologique si le DFG baisse. Le LDL-c à 0,68 g/L est déjà inférieur à la cible recommandée (< 0,70 g/L pour risque cardiovasculaire élevé) [09_Consensus_2026_Dyslipidemies.pdf, p. 19], justifiant le maintien de l’atorvastatine 40 mg sans ajustement. L’amlodipine 5 mg est conservée en association, avec une surveillance tensionnelle rapprochée pour envisager une titration vers 10 mg si la cible n’est pas atteinte.",
+    "sources": [
+      {
+        "type": "document",
+        "source": "03_HAS_2025_Parcours_de_soins_DT2.pdf",
+        "page": 46
+      },
+      {
+        "type": "document",
+        "source": "01_HAS_2024_Strategie_therapeutique_du_DT2.pdf",
+        "page": 21
+      },
+      {
+        "type": "rcp",
+        "source": "65501475_metformine_eg_500_mg_comprime_pellicule.md",
+        "name": "METFORMINE EG 500 mg, comprimé pelliculé"
+      },
+      {
+        "type": "document",
+        "source": "06_KDIGO_2022_Diabete_et_MRC.pdf",
+        "page": 82
+      },
+      {
+        "type": "document",
+        "source": "09_Consensus_2026_Dyslipidemies.pdf",
+        "page": 19
+      }
+    ],
+    "alerts": [],
+    "date": "28/11/2026 15:57"
+  },
+  "3": {
+    "ordonnance_apres": [
+      "Metformine 500 mg : 1 cp matin et soir",
+      "Ramipril 5 mg : 1 cp/j",
+      "Bisoprolol 5 mg : 1 cp/j",
+      "Furosémide 40 mg : 1 cp le matin",
+      "Atorvastatine 20 mg : 1 cp le soir",
+      "Dapagliflozine 10 mg : 1 cp le matin"
+    ],
+    "analyse_critique": "Le patient présente un DT2 avec une insuffisance cardiaque stable (FEVG 32 %, NYHA II). Selon les recommandations HAS [01_HAS_2024_Strategie_therapeutique_du_DT2.pdf, p. 32], tout patient DT2 avec IC doit recevoir un iSGLT2 pour réduire la mortalité et les hospitalisations pour IC, indépendamment de l'HbA1c ; j'ajoute donc la Dapagliflozine 10 mg : 1 cp le matin. La metformine à 1000 mg/j est maintenue car le DFG à 58 mL/min/1,73 m² autorise jusqu'à 2000 mg/j [RCP METFORMINE EG 500 mg, comprimé pelliculé]. L'alerte [KBS : Interaction DIURÉTIQUES DE L'ANSE + METFORMINE (Précaution d'emploi)] signale un risque d'acidose lactique en cas d'insuffisance rénale fonctionnelle sous diurétiques de l'anse ; la fonction rénale devra être surveillée régulièrement, notamment en cas de déshydratation ou d'aggravation de l'IC. Le ramipril à 5 mg/j est maintenu, l'association IEC + diurétique de l'anse comportant un risque d'hypotension et d'insuffisance rénale aiguë [KBS : Interaction DIURÉTIQUES HYPOKALIÉMIANTS + INHIBITEURS DE L'ENZYME DE CONVERSION (Précaution d'emploi)], mais le patient est stable et normotendu ; une surveillance de la créatininémie et de la kaliémie est recommandée [KBS : Interaction DIURÉTIQUES HYPOKALIÉMIANTS + INHIBITEURS DE L'ENZYME DE CONVERSION (Précaution d'emploi) ; RCP RAMIPRIL KRKA 5 mg, comprimé]. Le bisoprolol, le furosémide et l'atorvastatine sont conservés à leurs posologies actuelles, adaptées à la prise en charge de l'IC et de la prévention cardiovasculaire secondaire.",
+    "sources": [
+      {
+        "type": "document",
+        "source": "01_HAS_2024_Strategie_therapeutique_du_DT2.pdf",
+        "page": 32
+      },
+      {
+        "type": "rcp",
+        "source": "65501475_metformine_eg_500_mg_comprime_pellicule.md",
+        "name": "METFORMINE EG 500 mg, comprimé pelliculé"
+      },
+      {
+        "type": "alert",
+        "text": "Interaction DIURÉTIQUES DE L'ANSE + METFORMINE (Précaution d'emploi) : Acidose lactique due à la metformine, déclenchée par une éventuelle insuffisance rénale fonctionnelle, liée aux diurétiques de l'anse. Conduite à tenir : Ne pas utiliser la metformine lorsque la créatininémie dépasse 15 mg/l (135 µmol/l) chez l'homme, et 12 mg/l (110 µmol/l) chez la femme. [Prescription: Furosémide 40 mg : 1 cp le matin ; Metformine 500 mg : 1 cp matin et soir]"
+      },
+      {
+        "type": "alert",
+        "text": "Interaction DIURÉTIQUES HYPOKALIÉMIANTS + INHIBITEURS DE L'ENZYME DE CONVERSION (Précaution d'emploi) : Risque d'hypotension artérielle brutale et/ou d'insuffisance rénale aiguë lors de l'instauration ou de l'augmentation de la posologie d'un traitement par un inhibiteur de l'enzyme de conversion en cas de déplétion hydrosodée préexistante. Conduite à tenir : Dans l'hypertension artérielle, lorsqu'un traitement diurétique préalable a pu entraîner une déplétion hydrosodée, il faut : - soit arrêter le diurétique avant de débuter le traitement par l'IEC, et réintroduire un diurétique hypokaliémiant si nécessaire ultérieurement ; - soit administrer des doses initiales réduites d'IEC et augmenter progressivement la posologie. Dans l'insuffisance cardiaque congestive traitée par diurétiques, commencer par une dose très faible d'IEC, éventuellement après réduction de la dose du diurétique hypokaliémient associé. Dans tous les cas : surveiller la fonction rénale (créatininémie) dans les premières semaines du traitement par l'IEC. [Prescription: Furosémide 40 mg : 1 cp le matin ; Ramipril 5 mg : 1 cp/j]"
+      },
+      {
+        "type": "rcp",
+        "source": "60168465_ramipril_krka_5_mg_comprime.md",
+        "name": "RAMIPRIL KRKA 5 mg, comprimé"
+      }
+    ],
+    "alerts": [
+      "Interaction DIURÉTIQUES DE L'ANSE + METFORMINE (Précaution d'emploi) : Acidose lactique due à la metformine, déclenchée par une éventuelle insuffisance rénale fonctionnelle, liée aux diurétiques de l'anse. Conduite à tenir : Ne pas utiliser la metformine lorsque la créatininémie dépasse 15 mg/l (135 µmol/l) chez l'homme, et 12 mg/l (110 µmol/l) chez la femme. [Prescription: Furosémide 40 mg : 1 cp le matin ; Metformine 500 mg : 1 cp matin et soir]",
+      "Interaction DIURÉTIQUES HYPOKALIÉMIANTS + INHIBITEURS DE L'ENZYME DE CONVERSION (Précaution d'emploi) : Risque d'hypotension artérielle brutale et/ou d'insuffisance rénale aiguë lors de l'instauration ou de l'augmentation de la posologie d'un traitement par un inhibiteur de l'enzyme de conversion en cas de déplétion hydrosodée préexistante. Conduite à tenir : Dans l'hypertension artérielle, lorsqu'un traitement diurétique préalable a pu entraîner une déplétion hydrosodée, il faut : - soit arrêter le diurétique avant de débuter le traitement par l'IEC, et réintroduire un diurétique hypokaliémiant si nécessaire ultérieurement ; - soit administrer des doses initiales réduites d'IEC et augmenter progressivement la posologie. Dans l'insuffisance cardiaque congestive traitée par diurétiques, commencer par une dose très faible d'IEC, éventuellement après réduction de la dose du diurétique hypokaliémient associé. Dans tous les cas : surveiller la fonction rénale (créatininémie) dans les premières semaines du traitement par l'IEC. [Prescription: Furosémide 40 mg : 1 cp le matin ; Ramipril 5 mg : 1 cp/j]"
+    ],
+    "date": "28/11/2026 15:58"
+  },
+  "4": {
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Atorvastatine 40 mg : 1 cp le soir",
+      "Aspirine 75 mg : 1 cp/j",
+      "Ramipril 5 mg : 1 cp/j"
+    ],
+    "analyse_critique": "Le taux de LDL cholestérol est de 1,05 g/L, dépassant l'objectif de prévention secondaire fixé à moins de 0,55 g/L [09_Consensus_2026_Dyslipidemies.pdf, p. 19]. Il est donc nécessaire d'intensifier le traitement par statine en portant l'atorvastatine à 40 mg/jour, un écart supérieur à 30 % justifiant une augmentation posologique avant toute association [09_Consensus_2026_Dyslipidemies.pdf, p. 10]. La metformine à 2 g/j est maintenue car elle est sécuritaire avec un DFG de 85 mL/min et permet de conserver une HbA1c à 7,0 % [RCP METFORMINE EG 500 mg, comprimé pelliculé ; 06_KDIGO_2022_Diabete_et_MRC.pdf, p. 80]. L'aspirine à 75 mg/j est conservée car elle est formellement recommandée en prévention secondaire post-infarctus, où le bénéfice cardiovasculaire l'emporte sur le risque hémorragique [08_ADA_2026_Risque_cardiovasculaire.pdf, p. 15]. L'alerte du système [KBS : Interaction ACIDE ACETYLSALICYLIQUE + INHIBITEURS DE L'ENZYME DE CONVERSION (Précaution d'emploi)] concerne spécifiquement les doses antalgiques ou anti-inflammatoires de l'acide acétylsalicylique et ne s'applique pas à cette posologie cardioprotectrice, bien qu'une surveillance rénale régulière demeure prudente. Le ramipril à 5 mg/j maintient une tension artérielle optimale (122/76 mmHg) et assure une protection vasculaire post-IRM ; son dosage pourra être réévalué vers 10 mg si la tolérance le permet [12_HAS_Rapport_HTA.pdf, p. 95 ; RCP RAMIPRIL KRKA 5 mg, comprimé]. Un suivi biologique dans trois mois permettra de vérifier l'atteinte de la cible lipidique et l'absence d'effets indésirables.",
+    "sources": [
+      {
+        "type": "document",
+        "source": "09_Consensus_2026_Dyslipidemies.pdf",
+        "page": 19
+      },
+      {
+        "type": "document",
+        "source": "09_Consensus_2026_Dyslipidemies.pdf",
+        "page": 10
+      },
+      {
+        "type": "rcp",
+        "source": "65501475_metformine_eg_500_mg_comprime_pellicule.md",
+        "name": "METFORMINE EG 500 mg, comprimé pelliculé"
+      },
+      {
+        "type": "document",
+        "source": "06_KDIGO_2022_Diabete_et_MRC.pdf",
+        "page": 80
+      },
+      {
+        "type": "document",
+        "source": "08_ADA_2026_Risque_cardiovasculaire.pdf",
+        "page": 15
+      },
+      {
+        "type": "alert",
+        "text": "Interaction ACIDE ACETYLSALICYLIQUE + INHIBITEURS DE L'ENZYME DE CONVERSION (Précaution d'emploi) : Pour des doses anti-inflammatoires d'acide acétylsalicylique (>= 1g par prise et/ou >= 3g par jour) ou pour des doses antalgiques ou antipyrétiques (>= 500 mg par prise et/ou < 3g par jour) : Insuffisance rénale aiguë chez le patient à risque (âgé, déshydraté, sous diurétiques, avec une fonction rénale altérée), par diminution de la filtration glomérulaire secondaire à une diminution de la synthèse des prostaglandines rénales. Par ailleurs, réduction de l'effet antihypertenseur. Conduite à tenir : Hydrater le malade et surveiller la fonction rénale en début de traitement et régulièrement pendant l’association. [Prescription: Aspirine 75 mg : 1 cp/j ; Ramipril 5 mg : 1 cp/j]"
+      },
+      {
+        "type": "document",
+        "source": "12_HAS_Rapport_HTA.pdf",
+        "page": 95
+      },
+      {
+        "type": "rcp",
+        "source": "60168465_ramipril_krka_5_mg_comprime.md",
+        "name": "RAMIPRIL KRKA 5 mg, comprimé"
+      }
+    ],
+    "alerts": [
+      "Interaction ACIDE ACETYLSALICYLIQUE + INHIBITEURS DE L'ENZYME DE CONVERSION (Précaution d'emploi) : Pour des doses anti-inflammatoires d'acide acétylsalicylique (>= 1g par prise et/ou >= 3g par jour) ou pour des doses antalgiques ou antipyrétiques (>= 500 mg par prise et/ou < 3g par jour) : Insuffisance rénale aiguë chez le patient à risque (âgé, déshydraté, sous diurétiques, avec une fonction rénale altérée), par diminution de la filtration glomérulaire secondaire à une diminution de la synthèse des prostaglandines rénales. Par ailleurs, réduction de l'effet antihypertenseur. Conduite à tenir : Hydrater le malade et surveiller la fonction rénale en début de traitement et régulièrement pendant l’association. [Prescription: Aspirine 75 mg : 1 cp/j ; Ramipril 5 mg : 1 cp/j]"
+    ],
+    "date": "28/11/2026 15:58"
+  },
+  "5": {
+    "ordonnance_apres": [
+      "Metformine 500 mg : 1 cp matin et soir",
+      "Pravastatine 20 mg : 1 cp le soir"
+    ],
+    "analyse_critique": "La patiente présente des épisodes récurrents d’hypoglycémie symptomatique (0,55–0,65 g/L) favorisés par sa fragilité et ses repas irréguliers, sous l’effet de la gliclazide LP. Il convient de supprimer ce sulfamide hypoglycémiant, car les recommandations déconseillent l’instauration ou le maintien des sulfamides à longue durée d’action chez les personnes âgées fragiles en raison du risque iatrogène majeur [01_HAS_2024_Strategie_therapeutique_du_DT2.pdf, p. 29 ; 05_ADA_2026_Personne_agee.pdf, p. 10], et préconisent la désintensification thérapeutique après des épisodes hypoglycémiants [03_HAS_2025_Parcours_de_soins_DT2.pdf, p. 59]. L’HbA1c à 6,2 % est déjà bien contrôlée, voire trop serrée pour son âge et son état de santé, justifiant une simplification du traitement [03_HAS_2025_Parcours_de_soins_DT2.pdf, p. 66]. La metformine à 1000 mg/jour est maintenue car elle respecte les limites de sécurité rénale (dose maximale de 2000 mg/jour pour un DFG entre 45 et 59 mL/min) [RCP METFORMINE EG 500 mg, comprimé pelliculé ; 06_KDIGO_2022_Diabete_et_MRC.pdf, p. 80] et n’est pas incriminée dans les hypoglycémies. La pravastatine 20 mg est poursuivie pour la prévention cardiovasculaire [09_Consensus_2026_Dyslipidemies.pdf, p. 19 ; 09_Consensus_2026_Dyslipidemies.pdf, p. 10]. Une surveillance glycémique capillaire régulière et une éducation thérapeutique sur la prévention et le traitement des hypoglycémies seront renforcées [03_HAS_2025_Parcours_de_soins_DT2.pdf, p. 59 ; 03_HAS_2025_Parcours_de_soins_DT2.pdf, p. 59], avec une réévaluation des objectifs glycémiques et de la tolérance nutritionnelle à 3 mois [03_HAS_2025_Parcours_de_soins_DT2.pdf, p. 66 ; 01_HAS_2024_Strategie_therapeutique_du_DT2.pdf, p. 19].",
+    "sources": [
+      {
+        "type": "document",
+        "source": "01_HAS_2024_Strategie_therapeutique_du_DT2.pdf",
+        "page": 29
+      },
+      {
+        "type": "document",
+        "source": "05_ADA_2026_Personne_agee.pdf",
+        "page": 10
+      },
+      {
+        "type": "document",
+        "source": "03_HAS_2025_Parcours_de_soins_DT2.pdf",
+        "page": 59
+      },
+      {
+        "type": "document",
+        "source": "03_HAS_2025_Parcours_de_soins_DT2.pdf",
+        "page": 66
+      },
+      {
+        "type": "rcp",
+        "source": "65501475_metformine_eg_500_mg_comprime_pellicule.md",
+        "name": "METFORMINE EG 500 mg, comprimé pelliculé"
+      },
+      {
+        "type": "document",
+        "source": "06_KDIGO_2022_Diabete_et_MRC.pdf",
+        "page": 80
+      },
+      {
+        "type": "document",
+        "source": "09_Consensus_2026_Dyslipidemies.pdf",
+        "page": 19
+      },
+      {
+        "type": "document",
+        "source": "09_Consensus_2026_Dyslipidemies.pdf",
+        "page": 10
+      },
+      {
+        "type": "document",
+        "source": "01_HAS_2024_Strategie_therapeutique_du_DT2.pdf",
+        "page": 19
+      }
+    ],
+    "alerts": [],
+    "date": "28/11/2026 15:58"
+  },
+  "6": {
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Losartan 100 mg : 1 cp/j",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ],
+    "analyse_critique": "La pression artérielle moyenne du patient est de 155/94 mmHg, dépassant l'objectif recommandé de <140/90 mmHg pour un patient diabétique [12_HAS_Rapport_HTA.pdf, p. 52 ; 12_HAS_Rapport_HTA.pdf, p. 95]. Il convient donc d'augmenter la posologie de Losartan à 100 mg/jour, conformément à la RCP qui préconise cette dose pour optimiser l'efficacité antihypertensive [RCP LOSARTAN KRKA 50 mg, comprimé pelliculé]. La Metformine à 2 000 mg/j est maintenue car elle est efficace (HbA1c à 6,9 %), bien tolérée et parfaitement adaptée à son DFG de 90 mL/min [RCP METFORMINE EG 500 mg, comprimé pelliculé ; 06_KDIGO_2022_Diabete_et_MRC.pdf, p. 80]. L'Atorvastatine 20 mg/j est conservée ; un contrôle lipidique sera nécessaire pour s'assurer de l'atteinte de la cible LDL-C <1 g/L recommandée en prévention primaire chez le diabétique [09_Consensus_2026_Dyslipidemies.pdf, p. 19]. Un suivi régulier de la fonction rénale (annuel) et de la tension artérielle sera prescrit [RCP METFORMINE EG 500 mg, comprimé pelliculé].",
+    "sources": [
+      {
+        "type": "document",
+        "source": "12_HAS_Rapport_HTA.pdf",
+        "page": 52
+      },
+      {
+        "type": "document",
+        "source": "12_HAS_Rapport_HTA.pdf",
+        "page": 95
+      },
+      {
+        "type": "rcp",
+        "source": "62270675_losartan_krka_50_mg_comprime_pellicule.md",
+        "name": "LOSARTAN KRKA 50 mg, comprimé pelliculé"
+      },
+      {
+        "type": "rcp",
+        "source": "65501475_metformine_eg_500_mg_comprime_pellicule.md",
+        "name": "METFORMINE EG 500 mg, comprimé pelliculé"
+      },
+      {
+        "type": "document",
+        "source": "06_KDIGO_2022_Diabete_et_MRC.pdf",
+        "page": 80
+      },
+      {
+        "type": "document",
+        "source": "09_Consensus_2026_Dyslipidemies.pdf",
+        "page": 19
+      }
+    ],
+    "alerts": [],
+    "date": "28/11/2026 15:59"
+  },
+  "7": {
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Sémaglutide 0,5 mg/sem : 1 injection semainale",
+      "Rosuvastatine 10 mg : 1 cp/j"
+    ],
+    "analyse_critique": "Le patient présente un DT2 avec une obésité (IMC 36 kg/m²) et une HbA1c à 8,4 % non contrôlée, répondant à sa demande d'un traitement favorisant la perte pondérale. La metformine à 2 g/j est adaptée au DFG de 78 mL/min et ne nécessite pas de modification [RCP METFORMINE EG 500 mg, comprimé pelliculé]. La sitagliptine actuelle est peu efficace sur le poids et l'HbA1c ; selon les recommandations SFD et HAS, un agoniste des récepteurs du GLP-1 (aGLP-1) est privilégié chez le patient diabétique avec obésité et HbA1c élevée, car il offre une meilleure efficacité glycémique et une perte de poids supérieure aux iDPP4 [02_SFD_2025_Traitement_de_l_hyperglycemie.pdf, p. 2 ; 02_SFD_2025_Traitement_de_l_hyperglycemie.pdf, p. 12 ; 01_HAS_2024_Strategie_therapeutique_du_DT2.pdf, p. 22]. Je remplace donc la sitagliptine par un aGLP-1 (sémaglutide 0,5 mg/semaine) pour répondre à ses critères thérapeutiques. L'alerte [KBS : Interaction GLIPTINES + INHIBITEURS DE L'HMG-COA RÉDUCTASE (STATINES) (Précaution d'emploi)] sur le risque musculaire associé à la gliptine sous statine est résolue par cet arrêt, permettant de maintenir la rosuvastatine 10 mg pour la prévention cardiovasculaire [09_Consensus_2026_Dyslipidemies.pdf, p. 19]. Une surveillance clinique régulière incluant le suivi de l'HbA1c, de la fonction rénale et la titration progressive de l'aGLP-1 pour optimiser la tolérance digestive est indispensable.",
+    "sources": [
+      {
+        "type": "rcp",
+        "source": "65501475_metformine_eg_500_mg_comprime_pellicule.md",
+        "name": "METFORMINE EG 500 mg, comprimé pelliculé"
+      },
+      {
+        "type": "document",
+        "source": "02_SFD_2025_Traitement_de_l_hyperglycemie.pdf",
+        "page": 2
+      },
+      {
+        "type": "document",
+        "source": "02_SFD_2025_Traitement_de_l_hyperglycemie.pdf",
+        "page": 12
+      },
+      {
+        "type": "document",
+        "source": "01_HAS_2024_Strategie_therapeutique_du_DT2.pdf",
+        "page": 22
+      },
+      {
+        "type": "alert",
+        "text": "Interaction GLIPTINES + INHIBITEURS DE L'HMG-COA RÉDUCTASE (STATINES) (Précaution d'emploi) : Possibilité de survenue d’effets indésirables musculaires à l’introduction d’une gliptine, malgré le traitement antérieur par statine bien toléré. Conduite à tenir : Le contrôle régulier de la fonction rénale et le strict respect des doses sont impératifs. [Prescription: Sitagliptine 100 mg : 1 cp/j ; Rosuvastatine 10 mg : 1 cp/j]"
+      },
+      {
+        "type": "document",
+        "source": "09_Consensus_2026_Dyslipidemies.pdf",
+        "page": 19
+      }
+    ],
+    "alerts": [
+      "Interaction GLIPTINES + INHIBITEURS DE L'HMG-COA RÉDUCTASE (STATINES) (Précaution d'emploi) : Possibilité de survenue d’effets indésirables musculaires à l’introduction d’une gliptine, malgré le traitement antérieur par statine bien toléré. Conduite à tenir : Le contrôle régulier de la fonction rénale et le strict respect des doses sont impératifs. [Prescription: Sitagliptine 100 mg : 1 cp/j ; Rosuvastatine 10 mg : 1 cp/j]"
+    ],
+    "date": "28/11/2026 16:00"
+  },
+  "8": {
+    "ordonnance_apres": [
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ],
+    "analyse_critique": "La metformine doit être arrêtée car le DFG du patient est de 27 mL/min/1,73 m², ce qui la rend formellement contre-indiquée en raison du risque d'acidose lactique [06_KDIGO_2022_Diabete_et_MRC.pdf, p. 80 ; 05_ADA_2026_Personne_agee.pdf, p. 10 ; 02_SFD_2025_Traitement_de_l_hyperglycemie.pdf, p. 15 ; RCP METFORMINE EG 500 mg, comprimé pelliculé]. Le glimépiride est également supprimé en raison des hypoglycémies fréquentes (0,60 g/L) et des apports alimentaires irréguliers chez ce patient de 75 ans, les sulfamides étant fortement déconseillés dans ce contexte [05_ADA_2026_Personne_agee.pdf, p. 10 ; 01_HAS_2024_Strategie_therapeutique_du_DT2.pdf, p. 29 ; 03_HAS_2025_Parcours_de_soins_DT2.pdf, p. 59]. L'atorvastatine 20 mg est maintenue inchangée, car elle est indiquée pour la prévention cardiovasculaire chez le diabétique et ne nécessite pas d'ajustement rénal [09_Consensus_2026_Dyslipidemies.pdf, p. 19 ; RCP ATORVASTATINE EG 20 mg, comprimé pelliculé]. L'objectif glycémique actuel (HbA1c 7,5 %) est adapté à la fragilité et à la MRC G4, justifiant cette désintensification thérapeutique [03_HAS_2025_Parcours_de_soins_DT2.pdf, p. 66]. Une surveillance glycémique rapprochée et une réévaluation de la fonction rénale tous les 3 à 6 mois sont recommandées [05_ADA_2026_Personne_agee.pdf, p. 10]. Si le contrôle glycémique se détériore, l'ajout d'un agent à faible risque hypoglycémique (ex. iDPP4 comme la linagliptine ou un agoniste GLP-1) pourra être envisagé selon les données récentes [01_HAS_2024_Strategie_therapeutique_du_DT2.pdf, p. 29 ; 02_SFD_2025_Traitement_de_l_hyperglycemie.pdf, p. 15].",
+    "sources": [
+      {
+        "type": "document",
+        "source": "06_KDIGO_2022_Diabete_et_MRC.pdf",
+        "page": 80
+      },
+      {
+        "type": "document",
+        "source": "05_ADA_2026_Personne_agee.pdf",
+        "page": 10
+      },
+      {
+        "type": "document",
+        "source": "02_SFD_2025_Traitement_de_l_hyperglycemie.pdf",
+        "page": 15
+      },
+      {
+        "type": "rcp",
+        "source": "65501475_metformine_eg_500_mg_comprime_pellicule.md",
+        "name": "METFORMINE EG 500 mg, comprimé pelliculé"
+      },
+      {
+        "type": "document",
+        "source": "01_HAS_2024_Strategie_therapeutique_du_DT2.pdf",
+        "page": 29
+      },
+      {
+        "type": "document",
+        "source": "03_HAS_2025_Parcours_de_soins_DT2.pdf",
+        "page": 59
+      },
+      {
+        "type": "document",
+        "source": "09_Consensus_2026_Dyslipidemies.pdf",
+        "page": 19
+      },
+      {
+        "type": "rcp",
+        "source": "65082753_atorvastatine_eg_20_mg_comprime_pellicule.md",
+        "name": "ATORVASTATINE EG 20 mg, comprimé pelliculé"
+      },
+      {
+        "type": "document",
+        "source": "03_HAS_2025_Parcours_de_soins_DT2.pdf",
+        "page": 66
+      }
+    ],
+    "alerts": [],
+    "date": "28/11/2026 16:00"
+  },
+  "9": {
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Losartan 50 mg : 1 cp/j",
+      "Atorvastatine 20 mg : 1 cp soir"
+    ],
+    "analyse_critique": "Le taux d’HbA1c à 7,2 % indique un contrôle glycémique perfectible ; la posologie de metformine est donc augmentée de 1 g/j à 2 g/j (1 000 mg matin et soir), dose optimale et sécuritaire compte tenu d’un DFG à 80 mL/min [RCP METFORMINE EG 500 mg, comprimé pelliculé]. La concentration de LDL à 1,26 g/L dépasse l’objectif de < 1,0 g/L recommandé en prévention primaire chez le diabétique de type 2 [09_Consensus_2026_Dyslipidemies.pdf, p. 19] ; une statine (atorvastatine 20 mg/j au coucher) est donc ajoutée, le contexte confirmant l'absence de contre-indication. La losartan 50 mg/j est maintenue inchangée car la tension artérielle est déjà bien maîtrisée (120/76 mmHg). Une surveillance régulière de la fonction rénale et de la kaliémie est indispensable sous cette combinaison [RCP METFORMINE EG 500 mg, comprimé pelliculé ; RCP LOSARTAN KRKA 50 mg, comprimé pelliculé]. Un contrôle de l’HbA1c dans 3 mois et du bilan lipidique après 6 à 8 semaines de statine sera programmé, avec attention portée à la tolérance digestive et musculaire.",
+    "sources": [
+      {
+        "type": "rcp",
+        "source": "65501475_metformine_eg_500_mg_comprime_pellicule.md",
+        "name": "METFORMINE EG 500 mg, comprimé pelliculé"
+      },
+      {
+        "type": "document",
+        "source": "09_Consensus_2026_Dyslipidemies.pdf",
+        "page": 19
+      },
+      {
+        "type": "rcp",
+        "source": "62270675_losartan_krka_50_mg_comprime_pellicule.md",
+        "name": "LOSARTAN KRKA 50 mg, comprimé pelliculé"
+      }
+    ],
+    "alerts": [],
+    "date": "28/11/2026 16:01"
+  },
+  "10": {
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Apixaban 5 mg : 1 cp matin et soir",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ],
+    "analyse_critique": "L'aspirine à 75 mg est prescrite pour une prévention primaire sans antécédent cardiovasculaire, ce qui est déconseillé chez un patient de plus de 70 ans où le risque hémorragique l'emporte sur le bénéfice ischémique modeste [08_ADA_2026_Risque_cardiovasculaire.pdf, p. 14 ; 08_ADA_2026_Risque_cardiovasculaire.pdf, p. 14]. De plus, son association avec un anticoagulant oral majorise le risque de saignement, comme le signale l'alerte du système [KBS : Interaction ACIDE ACETYLSALICYLIQUE + ANTICOAGULANTS ORAUX (CI - ASDEC - APEC)]. Il convient donc d'arrêter immédiatement cette molécule. La metformine à 2 g/jour est adaptée à son DFG de 76 mL/min, mais un contrôle rénal régulier reste nécessaire chez le sujet âgé [RCP METFORMINE EG 500 mg, comprimé pelliculé ; 05_ADA_2026_Personne_agee.pdf, p. 10]. L'apixaban à 5 mg deux fois par jour et l'atorvastatine à 20 mg sont maintenus car leurs indications et posologies sont justifiées et conformes aux données cliniques. Un suivi rapproché de la fonction rénale et de l'équilibre glycémique sera mis en place, ainsi qu'une éducation thérapeutique expliquant l'arrêt de l'aspirine.",
+    "sources": [
+      {
+        "type": "document",
+        "source": "08_ADA_2026_Risque_cardiovasculaire.pdf",
+        "page": 14
+      },
+      {
+        "type": "alert",
+        "text": "Interaction ACIDE ACETYLSALICYLIQUE + ANTICOAGULANTS ORAUX (CI - ASDEC - APEC) : Majoration du risque hémorragique, notamment en cas d’antécédent d’ulcère gastro-duodénal. Conduite à tenir : Contre-indication avec : - des doses anti-inflammatoires d'acide acétylsalicylique (>=1g par prise et/ou >=3g par jour) - des doses antalgiques ou antipyrétiques (>=500 mg par prise et/ou <3g par jour) et en cas d’antécédent d’ulcère gastro-duodénal Association déconseillée avec : - des doses antalgiques ou antipyrétiques (>=500 mg par prise et/ou <3g par jour) en l'absence d’antécédent d’ulcère gastro-duodénal - des doses antiagrégantes (de 50 mg à 375 mg par jour) et en cas d’antécédent d’ulcère gastro-duodénal. Nécessité d'un contrôle le cas échéant, en particulier du temps de saignement. A prendre en compte avec : - des doses antiagrégantes (de 50 mg à 375 mg par jour). [Prescription: Aspirine 75 mg : 1 cp/j ; Apixaban 5 mg : 1 cp matin et soir]"
+      },
+      {
+        "type": "rcp",
+        "source": "65501475_metformine_eg_500_mg_comprime_pellicule.md",
+        "name": "METFORMINE EG 500 mg, comprimé pelliculé"
+      },
+      {
+        "type": "document",
+        "source": "05_ADA_2026_Personne_agee.pdf",
+        "page": 10
+      }
+    ],
+    "alerts": [
+      "Interaction ACIDE ACETYLSALICYLIQUE + ANTICOAGULANTS ORAUX (CI - ASDEC - APEC) : Majoration du risque hémorragique, notamment en cas d’antécédent d’ulcère gastro-duodénal. Conduite à tenir : Contre-indication avec : - des doses anti-inflammatoires d'acide acétylsalicylique (>=1g par prise et/ou >=3g par jour) - des doses antalgiques ou antipyrétiques (>=500 mg par prise et/ou <3g par jour) et en cas d’antécédent d’ulcère gastro-duodénal Association déconseillée avec : - des doses antalgiques ou antipyrétiques (>=500 mg par prise et/ou <3g par jour) en l'absence d’antécédent d’ulcère gastro-duodénal - des doses antiagrégantes (de 50 mg à 375 mg par jour) et en cas d’antécédent d’ulcère gastro-duodénal. Nécessité d'un contrôle le cas échéant, en particulier du temps de saignement. A prendre en compte avec : - des doses antiagrégantes (de 50 mg à 375 mg par jour). [Prescription: Aspirine 75 mg : 1 cp/j ; Apixaban 5 mg : 1 cp matin et soir]"
+    ],
+    "date": "28/11/2026 16:01"
+  },
+  "11": {
+    "ordonnance_apres": [
+      "Metformine 500 mg : 1 cp matin et soir",
+      "Ramipril 5 mg : 1 cp/j",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ],
+    "analyse_critique": "Le traitement par ibuprofène doit être arrêté en raison du risque majeur d’insuffisance rénale aiguë lié à l’association AINS-IEC-diurétique chez ce patient âgé atteint de MRC [KBS : Interaction ANTI-INFLAMMATOIRES NON STÉROÏDIENS + DIURÉTIQUES (Précaution d'emploi) ; KBS : Interaction ANTI-INFLAMMATOIRES NON STÉROÏDIENS + INHIBITEURS DE L'ENZYME DE CONVERSION (Précaution d'emploi)]. La furosémide est supprimée car elle n’est pas indiquée dans la prise en charge de l’hypertension artérielle isolée sans signe de surcharge volémique, et son arrêt réduit les risques d’hypovolémie et d’interactions [10_ESH_2023_Hypertension_arterielle.pdf, p. 57]. La metformine est augmentée à 1 g/jour (1 cp matin et soir) pour respecter la dose maximale autorisée avec un DFG compris entre 30 et 44 mL/min/1,73 m², permettant d’atteindre l’objectif d’HbA1c cible ≤ 7 % [RCP METFORMINE EG 500 mg, comprimé pelliculé ; 02_SFD_2025_Traitement_de_l_hyperglycemie.pdf, p. 14]. Le ramipril à 5 mg/j et l’atorvastatine à 20 mg/j sont maintenus inchangés, leurs posologies étant déjà optimisées et conformes aux recommandations pour cette fonction rénale [06_KDIGO_2022_Diabete_et_MRC.pdf, p. 35 ; RCP ATORVASTATINE EG 20 mg, comprimé pelliculé]. Une surveillance biologique rapprochée (créatininémie, kaliémie) est requise dans les semaines suivant ces ajustements, suivie d’un contrôle de la fonction rénale tous les 3 à 6 mois tant que la metformine est poursuivie [RCP METFORMINE EG 500 mg, comprimé pelliculé].",
+    "sources": [
+      {
+        "type": "alert",
+        "text": "Interaction ANTI-INFLAMMATOIRES NON STÉROÏDIENS + DIURÉTIQUES (Précaution d'emploi) : Insuffisance rénale aiguë chez le patient à risque (âgé, déshydraté, sous diurétiques, avec une fonction rénale altérée), par diminution de la filtration glomérulaire secondaire à une diminution de la synthèse des prostaglandines rénales. Ces effets sont généralement réversibles. Par ailleurs, réduction de l’effet antihypertenseur. Conduite à tenir : Hydrater le malade et surveiller la fonction rénale en début de traitement et régulièrement pendant l'association. [Prescription: Ibuprofène 400 mg : 1 cp 3 fois/j ; Furosémide 20 mg : 1 cp le matin]"
+      },
+      {
+        "type": "alert",
+        "text": "Interaction ANTI-INFLAMMATOIRES NON STÉROÏDIENS + INHIBITEURS DE L'ENZYME DE CONVERSION (Précaution d'emploi) : Insuffisance rénale aiguë chez le patient à risque (âgé, déshydraté, sous diurétiques, avec une fonction rénale altérée), par diminution de la filtration glomérulaire secondaire à une diminution de la synthèse des prostaglandines rénales. Ces effets sont généralement réversibles. Par ailleurs, réduction de l’effet antihypertenseur. Conduite à tenir : Hydrater le malade et surveiller la fonction rénale en début de traitement et régulièrement pendant l’association. [Prescription: Ibuprofène 400 mg : 1 cp 3 fois/j ; Ramipril 5 mg : 1 cp/j]"
+      },
+      {
+        "type": "document",
+        "source": "10_ESH_2023_Hypertension_arterielle.pdf",
+        "page": 57
+      },
+      {
+        "type": "rcp",
+        "source": "65501475_metformine_eg_500_mg_comprime_pellicule.md",
+        "name": "METFORMINE EG 500 mg, comprimé pelliculé"
+      },
+      {
+        "type": "document",
+        "source": "02_SFD_2025_Traitement_de_l_hyperglycemie.pdf",
+        "page": 14
+      },
+      {
+        "type": "document",
+        "source": "06_KDIGO_2022_Diabete_et_MRC.pdf",
+        "page": 35
+      },
+      {
+        "type": "rcp",
+        "source": "65082753_atorvastatine_eg_20_mg_comprime_pellicule.md",
+        "name": "ATORVASTATINE EG 20 mg, comprimé pelliculé"
+      }
+    ],
+    "alerts": [
+      "Interaction ANTI-INFLAMMATOIRES NON STÉROÏDIENS + DIURÉTIQUES (Précaution d'emploi) : Insuffisance rénale aiguë chez le patient à risque (âgé, déshydraté, sous diurétiques, avec une fonction rénale altérée), par diminution de la filtration glomérulaire secondaire à une diminution de la synthèse des prostaglandines rénales. Ces effets sont généralement réversibles. Par ailleurs, réduction de l’effet antihypertenseur. Conduite à tenir : Hydrater le malade et surveiller la fonction rénale en début de traitement et régulièrement pendant l'association. [Prescription: Ibuprofène 400 mg : 1 cp 3 fois/j ; Furosémide 20 mg : 1 cp le matin]",
+      "Interaction ANTI-INFLAMMATOIRES NON STÉROÏDIENS + INHIBITEURS DE L'ENZYME DE CONVERSION (Précaution d'emploi) : Insuffisance rénale aiguë chez le patient à risque (âgé, déshydraté, sous diurétiques, avec une fonction rénale altérée), par diminution de la filtration glomérulaire secondaire à une diminution de la synthèse des prostaglandines rénales. Ces effets sont généralement réversibles. Par ailleurs, réduction de l’effet antihypertenseur. Conduite à tenir : Hydrater le malade et surveiller la fonction rénale en début de traitement et régulièrement pendant l’association. [Prescription: Ibuprofène 400 mg : 1 cp 3 fois/j ; Ramipril 5 mg : 1 cp/j]",
+      "Interaction DIURÉTIQUES DE L'ANSE + METFORMINE (Précaution d'emploi) : Acidose lactique due à la metformine, déclenchée par une éventuelle insuffisance rénale fonctionnelle, liée aux diurétiques de l'anse. Conduite à tenir : Ne pas utiliser la metformine lorsque la créatininémie dépasse 15 mg/l (135 µmol/l) chez l'homme, et 12 mg/l (110 µmol/l) chez la femme. [Prescription: Furosémide 20 mg : 1 cp le matin ; Metformine 500 mg : 1 cp/j]",
+      "Interaction DIURÉTIQUES HYPOKALIÉMIANTS + INHIBITEURS DE L'ENZYME DE CONVERSION (Précaution d'emploi) : Risque d'hypotension artérielle brutale et/ou d'insuffisance rénale aiguë lors de l'instauration ou de l'augmentation de la posologie d'un traitement par un inhibiteur de l'enzyme de conversion en cas de déplétion hydrosodée préexistante. Conduite à tenir : Dans l'hypertension artérielle, lorsqu'un traitement diurétique préalable a pu entraîner une déplétion hydrosodée, il faut : - soit arrêter le diurétique avant de débuter le traitement par l'IEC, et réintroduire un diurétique hypokaliémiant si nécessaire ultérieurement ; - soit administrer des doses initiales réduites d'IEC et augmenter progressivement la posologie. Dans l'insuffisance cardiaque congestive traitée par diurétiques, commencer par une dose très faible d'IEC, éventuellement après réduction de la dose du diurétique hypokaliémient associé. Dans tous les cas : surveiller la fonction rénale (créatininémie) dans les premières semaines du traitement par l'IEC. [Prescription: Furosémide 20 mg : 1 cp le matin ; Ramipril 5 mg : 1 cp/j]"
+    ],
+    "date": "28/11/2026 16:01"
+  },
+  "12": {
+    "ordonnance_apres": [
+      "Metformine 500 mg : 1 cp matin et soir",
+      "Losartan 100 mg : 1 cp/j",
+      "Amlodipine 10 mg : 1 cp/j",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ],
+    "analyse_critique": "La patiente présente une hypotension orthostatique symptomatique avec une chute tensionnelle importante au lever, probablement aggravée par la déplétion hydrosodée liée à l'association indapamide/losartan [KBS : Interaction ANTAGONISTES DES RÉCEPTEURS DE L'ANGIOTENSINE II + DIURÉTIQUES HYPOKALIÉMIANTS (Précaution d'emploi)]. Il est donc nécessaire d'arrêter l'indapamide LP pour restaurer le volume intravasculaire et faire disparaître les vertiges. La metformine à 1000 mg/jour est maintenue car elle respecte la dose maximale de 2000 mg/j recommandée pour un DFG compris entre 45 et 59 mL/min [RCP METFORMINE EG 500 mg, comprimé pelliculé]. Le losartan et l'amlodipine sont conservés à leurs doses actuelles, mais une surveillance tensionnelle rapprochée est indispensable pour éviter une hypotension persistante. Un contrôle de la fonction rénale et de la kaliémie sera réalisé dans les semaines suivant l'arrêt du diurétique, et la prise en charge dyslipidémique reste adaptée au risque cardiovasculaire du diabète de type 2 [09_Consensus_2026_Dyslipidemies.pdf, p. 19].",
+    "sources": [
+      {
+        "type": "alert",
+        "text": "Interaction ANTAGONISTES DES RÉCEPTEURS DE L'ANGIOTENSINE II + DIURÉTIQUES HYPOKALIÉMIANTS (Précaution d'emploi) : Risque d'hypotension artérielle brutale et/ou d'insuffisance rénale aiguë lors de l'instauration ou de l'augmentation de la posologie d'un traitement par un antagoniste de l'angiotensine II en cas de déplétion hydrosodée préexistante. Conduite à tenir : Dans l'hypertension artérielle, lorsqu'un traitement diurétique préalable a pu entraîner une déplétion hydrosodée, il faut : - soit arrêter le diurétique avant de débuter le traitement par l'antagoniste de l'angiotensine II, et réintroduire un diurétique hypokaliémiant si nécessaire ultérieurement ; - soit administrer des doses initiales réduites d'antagoniste de l'angiotensine II et augmenter progressivement la posologie. Dans tous les cas : surveiller la fonction rénale (créatininémie) dans les premières semaines du traitement par l'antagoniste de l'angiotensine II. [Prescription: Losartan 100 mg : 1 cp/j ; Indapamide LP 1,5 mg : 1 cp le matin]"
+      },
+      {
+        "type": "rcp",
+        "source": "65501475_metformine_eg_500_mg_comprime_pellicule.md",
+        "name": "METFORMINE EG 500 mg, comprimé pelliculé"
+      },
+      {
+        "type": "document",
+        "source": "09_Consensus_2026_Dyslipidemies.pdf",
+        "page": 19
+      }
+    ],
+    "alerts": [
+      "Interaction ANTAGONISTES DES RÉCEPTEURS DE L'ANGIOTENSINE II + DIURÉTIQUES HYPOKALIÉMIANTS (Précaution d'emploi) : Risque d'hypotension artérielle brutale et/ou d'insuffisance rénale aiguë lors de l'instauration ou de l'augmentation de la posologie d'un traitement par un antagoniste de l'angiotensine II en cas de déplétion hydrosodée préexistante. Conduite à tenir : Dans l'hypertension artérielle, lorsqu'un traitement diurétique préalable a pu entraîner une déplétion hydrosodée, il faut : - soit arrêter le diurétique avant de débuter le traitement par l'antagoniste de l'angiotensine II, et réintroduire un diurétique hypokaliémiant si nécessaire ultérieurement ; - soit administrer des doses initiales réduites d'antagoniste de l'angiotensine II et augmenter progressivement la posologie. Dans tous les cas : surveiller la fonction rénale (créatininémie) dans les premières semaines du traitement par l'antagoniste de l'angiotensine II. [Prescription: Losartan 100 mg : 1 cp/j ; Indapamide LP 1,5 mg : 1 cp le matin]"
+    ],
+    "date": "28/11/2026 16:01"
+  },
+  "13": {
+    "ordonnance_apres": [
+      "Prégabaline 75 mg : 1 gélule le soir",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ],
+    "analyse_critique": "La metformine est correctement absente de l’ordonnance, son utilisation étant formellement contre-indiquée en cas de DFG inférieur à 30 mL/min/1,73 m² en raison du risque d’acidose lactique [RCP METFORMINE EG 500 mg, comprimé pelliculé ; 06_KDIGO_2022_Diabete_et_MRC.pdf, p. 80]. La prégabaline, actuellement à 150 mg/jour, doit être réduite à 75 mg le soir : bien que la dose maximale autorisée pour une clairance de 15 à 30 mL/min soit de 150 mg/j [RCP PREGABALINE EG 75 mg, gélule], le patient présente une somnolence diurne et des chutes depuis l’augmentation posologique, témoignant d’une intolérance centrale ; une prise unique nocturne à dose réduite limitera ces effets indésirables tout en maintenant un effet antalgique. L’atorvastatine 20 mg le soir est maintenue inchangée, aucune adaptation rénale n’étant requise pour cette molécule [RCP ATORVASTATINE EG 20 mg, comprimé pelliculé]. Un suivi régulier de la fonction rénale, de l’équilibre glycémique et de la tolérance à la prégabaline est recommandé, avec une réévaluation de la prise en charge de la neuropathie si les symptômes persistent.",
+    "sources": [
+      {
+        "type": "rcp",
+        "source": "65501475_metformine_eg_500_mg_comprime_pellicule.md",
+        "name": "METFORMINE EG 500 mg, comprimé pelliculé"
+      },
+      {
+        "type": "document",
+        "source": "06_KDIGO_2022_Diabete_et_MRC.pdf",
+        "page": 80
+      },
+      {
+        "type": "rcp",
+        "source": "66511091_pregabaline_eg_75_mg_gelule.md",
+        "name": "PREGABALINE EG 75 mg, gélule"
+      },
+      {
+        "type": "rcp",
+        "source": "65082753_atorvastatine_eg_20_mg_comprime_pellicule.md",
+        "name": "ATORVASTATINE EG 20 mg, comprimé pelliculé"
+      }
+    ],
+    "alerts": [],
+    "date": "28/11/2026 16:02"
+  },
+  "14": {
+    "ordonnance_apres": [
+      "Metformine 500 mg : 1 cp matin et soir",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ],
+    "analyse_critique": "Le profil glycémique est stable avec une HbA1c à 7,3 %, cible recommandée pour une patiente de 78 ans [02_SFD_2025_Traitement_de_l_hyperglycemie.pdf, p. 4]. La metformine 1 g/j est maintenue car elle est bien tolérée et adaptée à son DFG de 67 mL/min/1,73 m², la dose maximale étant de 3 g/j [RCP METFORMINE EG 500 mg, comprimé pelliculé]. L'atorvastatine 20 mg/j est conservée comme traitement lipidique de fond standard [RCP ATORVASTATINE EG 20 mg, comprimé pelliculé]. L'oméprazole 40 mg/j est supprimé car le patient est asymptomatique depuis longtemps et ne présente aucun facteur de risque justifiant un traitement de fond prolongé [RCP OMEPRAZOLE EG 20 mg, gélule gastro-résistante]. L'arrêt d'un IPP chez la personne âgée sans indication claire est recommandé pour limiter les effets indésirables à long terme (recommandation clinique standard). Une surveillance clinique régulière et un contrôle annuel de la fonction rénale seront maintenus.",
+    "sources": [
+      {
+        "type": "document",
+        "source": "02_SFD_2025_Traitement_de_l_hyperglycemie.pdf",
+        "page": 4
+      },
+      {
+        "type": "rcp",
+        "source": "65501475_metformine_eg_500_mg_comprime_pellicule.md",
+        "name": "METFORMINE EG 500 mg, comprimé pelliculé"
+      },
+      {
+        "type": "rcp",
+        "source": "65082753_atorvastatine_eg_20_mg_comprime_pellicule.md",
+        "name": "ATORVASTATINE EG 20 mg, comprimé pelliculé"
+      },
+      {
+        "type": "rcp",
+        "source": "69792010_omeprazole_eg_20_mg_gelule_gastro_resistante.md",
+        "name": "OMEPRAZOLE EG 20 mg, gélule gastro-résistante"
+      }
+    ],
+    "alerts": [],
+    "date": "28/11/2026 16:02"
+  },
+  "15": {
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Ramipril 5 mg : 1 cp/j",
+      "Bisoprolol 5 mg : 1 cp/j",
+      "Furosémide 40 mg : 1 cp le matin",
+      "Dapagliflozine 10 mg : 1 cp le matin"
+    ],
+    "analyse_critique": "La pioglitazone est arrêtée en raison de l’insuffisance cardiaque symptomatique (FEVG 35 %, œdèmes) et du risque majeur de rétention hydrosodée et d’aggravation de l’IC [05_ADA_2026_Personne_agee.pdf, p. 10]. La metformine est maintenue à 2 000 mg/j car le DFG à 70 mL/min permet une dose maximale de 3 000 mg/j [RCP METFORMINE EG 500 mg, comprimé pelliculé] ; l’alerte [KBS : Interaction DIURÉTIQUES DE L'ANSE + METFORMINE (Précaution d'emploi)] sur le risque d’acidose lactique avec les diurétiques de l’anse est prise en compte mais ne justifie pas l’arrêt compte tenu de la fonction rénale stable et de la pression artérielle normale, sous réserve d’un contrôle régulier. Le ramipril et le bisoprolol sont conservés à leurs doses actuelles, piliers de la prise en charge de l’IC à FEVG réduite, mais une surveillance tensionnelle et rénale rapprochée est indispensable face au risque d’hypotension et d’insuffisance rénale fonctionnelle lié au furosémide [KBS : Interaction DIURÉTIQUES HYPOKALIÉMIANTS + INHIBITEURS DE L'ENZYME DE CONVERSION (Précaution d'emploi) ; RCP RAMIPRIL KRKA 5 mg, comprimé]. Un iSGLT2 (dapagliflozine 10 mg) est ajouté en première intention selon les recommandations HAS 2024 (grade A) pour tout patient DT2 avec IC symptomatique, indépendamment de l’HbA1c ou de la metformine, afin de réduire la mortalité et les hospitalisations pour IC [01_HAS_2024_Strategie_therapeutique_du_DT2.pdf, p. 21 ; 01_HAS_2024_Strategie_therapeutique_du_DT2.pdf, p. 32 ; 08_ADA_2026_Risque_cardiovasculaire.pdf, p. 21]. Un bilan rénal, ionogramme et contrôle tensionnel seront réalisés dans les 15 jours suivant ces ajustements.",
+    "sources": [
+      {
+        "type": "document",
+        "source": "05_ADA_2026_Personne_agee.pdf",
+        "page": 10
+      },
+      {
+        "type": "rcp",
+        "source": "65501475_metformine_eg_500_mg_comprime_pellicule.md",
+        "name": "METFORMINE EG 500 mg, comprimé pelliculé"
+      },
+      {
+        "type": "alert",
+        "text": "Interaction DIURÉTIQUES DE L'ANSE + METFORMINE (Précaution d'emploi) : Acidose lactique due à la metformine, déclenchée par une éventuelle insuffisance rénale fonctionnelle, liée aux diurétiques de l'anse. Conduite à tenir : Ne pas utiliser la metformine lorsque la créatininémie dépasse 15 mg/l (135 µmol/l) chez l'homme, et 12 mg/l (110 µmol/l) chez la femme. [Prescription: Furosémide 40 mg : 1 cp le matin ; Metformine 1 000 mg : 1 cp matin et soir]"
+      },
+      {
+        "type": "alert",
+        "text": "Interaction DIURÉTIQUES HYPOKALIÉMIANTS + INHIBITEURS DE L'ENZYME DE CONVERSION (Précaution d'emploi) : Risque d'hypotension artérielle brutale et/ou d'insuffisance rénale aiguë lors de l'instauration ou de l'augmentation de la posologie d'un traitement par un inhibiteur de l'enzyme de conversion en cas de déplétion hydrosodée préexistante. Conduite à tenir : Dans l'hypertension artérielle, lorsqu'un traitement diurétique préalable a pu entraîner une déplétion hydrosodée, il faut : - soit arrêter le diurétique avant de débuter le traitement par l'IEC, et réintroduire un diurétique hypokaliémiant si nécessaire ultérieurement ; - soit administrer des doses initiales réduites d'IEC et augmenter progressivement la posologie. Dans l'insuffisance cardiaque congestive traitée par diurétiques, commencer par une dose très faible d'IEC, éventuellement après réduction de la dose du diurétique hypokaliémient associé. Dans tous les cas : surveiller la fonction rénale (créatininémie) dans les premières semaines du traitement par l'IEC. [Prescription: Furosémide 40 mg : 1 cp le matin ; Ramipril 5 mg : 1 cp/j]"
+      },
+      {
+        "type": "rcp",
+        "source": "60168465_ramipril_krka_5_mg_comprime.md",
+        "name": "RAMIPRIL KRKA 5 mg, comprimé"
+      },
+      {
+        "type": "document",
+        "source": "01_HAS_2024_Strategie_therapeutique_du_DT2.pdf",
+        "page": 21
+      },
+      {
+        "type": "document",
+        "source": "01_HAS_2024_Strategie_therapeutique_du_DT2.pdf",
+        "page": 32
+      },
+      {
+        "type": "document",
+        "source": "08_ADA_2026_Risque_cardiovasculaire.pdf",
+        "page": 21
+      }
+    ],
+    "alerts": [
+      "Interaction DIURÉTIQUES DE L'ANSE + METFORMINE (Précaution d'emploi) : Acidose lactique due à la metformine, déclenchée par une éventuelle insuffisance rénale fonctionnelle, liée aux diurétiques de l'anse. Conduite à tenir : Ne pas utiliser la metformine lorsque la créatininémie dépasse 15 mg/l (135 µmol/l) chez l'homme, et 12 mg/l (110 µmol/l) chez la femme. [Prescription: Furosémide 40 mg : 1 cp le matin ; Metformine 1 000 mg : 1 cp matin et soir]",
+      "Interaction DIURÉTIQUES HYPOKALIÉMIANTS + INHIBITEURS DE L'ENZYME DE CONVERSION (Précaution d'emploi) : Risque d'hypotension artérielle brutale et/ou d'insuffisance rénale aiguë lors de l'instauration ou de l'augmentation de la posologie d'un traitement par un inhibiteur de l'enzyme de conversion en cas de déplétion hydrosodée préexistante. Conduite à tenir : Dans l'hypertension artérielle, lorsqu'un traitement diurétique préalable a pu entraîner une déplétion hydrosodée, il faut : - soit arrêter le diurétique avant de débuter le traitement par l'IEC, et réintroduire un diurétique hypokaliémiant si nécessaire ultérieurement ; - soit administrer des doses initiales réduites d'IEC et augmenter progressivement la posologie. Dans l'insuffisance cardiaque congestive traitée par diurétiques, commencer par une dose très faible d'IEC, éventuellement après réduction de la dose du diurétique hypokaliémient associé. Dans tous les cas : surveiller la fonction rénale (créatininémie) dans les premières semaines du traitement par l'IEC. [Prescription: Furosémide 40 mg : 1 cp le matin ; Ramipril 5 mg : 1 cp/j]"
+    ],
+    "date": "28/11/2026 16:03"
+  },
+  "16": {
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ],
+    "analyse_critique": "L’empagliflozine doit être arrêtée en raison des trois candidoses vulvovaginales symptomatiques documentées depuis son introduction, effet indésirable connu de la classe, et du souhait explicite de la patiente de changer de traitement. La metformine à 2 g/j est maintenue, sa posologie étant adaptée à son DFG de 90 mL/min et correspondant à la dose maximale recommandée [RCP METFORMINE EG 500 mg, comprimé pelliculé]. L’atorvastatine 20 mg est poursuivie pour la prévention cardiovasculaire primaire, conformément aux recommandations ciblant un LDL-c < 1 g/L chez les diabétiques à risque modéré [09_Consensus_2026_Dyslipidemies.pdf, p. 19]. Le contrôle de l’HbA1c devra être réévalué dans 3 mois pour vérifier l’atteinte de l’objectif glycémique (< 7 % ou < 7,5 % selon le profil) [01_HAS_2024_Strategie_therapeutique_du_DT2.pdf, p. 44]. Un bilan lipidique de contrôle sera prescrit pour s’assurer du respect de la cible LDL-c [09_Consensus_2026_Dyslipidemies.pdf, p. 19]. La fonction rénale sera surveillée annuellement, comme recommandé pour la metformine [RCP METFORMINE EG 500 mg, comprimé pelliculé].",
+    "sources": [
+      {
+        "type": "rcp",
+        "source": "65501475_metformine_eg_500_mg_comprime_pellicule.md",
+        "name": "METFORMINE EG 500 mg, comprimé pelliculé"
+      },
+      {
+        "type": "document",
+        "source": "09_Consensus_2026_Dyslipidemies.pdf",
+        "page": 19
+      },
+      {
+        "type": "document",
+        "source": "01_HAS_2024_Strategie_therapeutique_du_DT2.pdf",
+        "page": 44
+      }
+    ],
+    "alerts": [],
+    "date": "28/11/2026 16:03"
+  },
+  "17": {
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Losartan 50 mg : 1 cp/j",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ],
+    "analyse_critique": "L'hydrochlorothiazide doit être arrêté en raison des trois crises de goutte par an survenues depuis son introduction, l'uricémie étant élevée à 490 µmol/L, les thiazidiques étant connus pour majorer l'hyperuricémie et le risque de poussées goutteuses [10_ESH_2023_Hypertension_arterielle.pdf, p. 57 ; 12_HAS_Rapport_HTA.pdf, p. 68]. La pression artérielle étant bien contrôlée à domicile (138/84 mmHg) sous losartan seul, aucune substitution n'est nécessaire à ce stade. La metformine à 2 000 mg/j est adaptée au DFG de 75 mL/min (dose maximale recommandée de 3 000 mg) [RCP METFORMINE EG 500 mg, comprimé pelliculé], avec un contrôle de la fonction rénale tous les 3 à 6 mois préconisé [05_ADA_2026_Personne_agee.pdf, p. 10]. L'atorvastatine 20 mg reste indiquée pour la prévention cardiovasculaire primaire chez le patient diabétique [09_Consensus_2026_Dyslipidemies.pdf, p. 19]. L'alerte [KBS : Interaction ANTAGONISTES DES RÉCEPTEURS DE L'ANGIOTENSINE II + DIURÉTIQUES HYPOKALIÉMIANTS (Précaution d'emploi)] concernant l'association ARA II/diurétique hypokaliémiant est levée par l'arrêt du diurétique, éliminant ainsi le risque d'hypotension ou d'insuffisance rénale aiguë lié à une déplétion volémique. Le suivi clinique et biologique (DFG, kaliémie, uricémie) sera maintenu.",
+    "sources": [
+      {
+        "type": "document",
+        "source": "10_ESH_2023_Hypertension_arterielle.pdf",
+        "page": 57
+      },
+      {
+        "type": "document",
+        "source": "12_HAS_Rapport_HTA.pdf",
+        "page": 68
+      },
+      {
+        "type": "rcp",
+        "source": "65501475_metformine_eg_500_mg_comprime_pellicule.md",
+        "name": "METFORMINE EG 500 mg, comprimé pelliculé"
+      },
+      {
+        "type": "document",
+        "source": "05_ADA_2026_Personne_agee.pdf",
+        "page": 10
+      },
+      {
+        "type": "document",
+        "source": "09_Consensus_2026_Dyslipidemies.pdf",
+        "page": 19
+      },
+      {
+        "type": "alert",
+        "text": "Interaction ANTAGONISTES DES RÉCEPTEURS DE L'ANGIOTENSINE II + DIURÉTIQUES HYPOKALIÉMIANTS (Précaution d'emploi) : Risque d'hypotension artérielle brutale et/ou d'insuffisance rénale aiguë lors de l'instauration ou de l'augmentation de la posologie d'un traitement par un antagoniste de l'angiotensine II en cas de déplétion hydrosodée préexistante. Conduite à tenir : Dans l'hypertension artérielle, lorsqu'un traitement diurétique préalable a pu entraîner une déplétion hydrosodée, il faut : - soit arrêter le diurétique avant de débuter le traitement par l'antagoniste de l'angiotensine II, et réintroduire un diurétique hypokaliémiant si nécessaire ultérieurement ; - soit administrer des doses initiales réduites d'antagoniste de l'angiotensine II et augmenter progressivement la posologie. Dans tous les cas : surveiller la fonction rénale (créatininémie) dans les premières semaines du traitement par l'antagoniste de l'angiotensine II. [Prescription: Losartan 50 mg : 1 cp/j ; Hydrochlorothiazide 25 mg : 1 cp le matin]"
+      }
+    ],
+    "alerts": [
+      "Interaction ANTAGONISTES DES RÉCEPTEURS DE L'ANGIOTENSINE II + DIURÉTIQUES HYPOKALIÉMIANTS (Précaution d'emploi) : Risque d'hypotension artérielle brutale et/ou d'insuffisance rénale aiguë lors de l'instauration ou de l'augmentation de la posologie d'un traitement par un antagoniste de l'angiotensine II en cas de déplétion hydrosodée préexistante. Conduite à tenir : Dans l'hypertension artérielle, lorsqu'un traitement diurétique préalable a pu entraîner une déplétion hydrosodée, il faut : - soit arrêter le diurétique avant de débuter le traitement par l'antagoniste de l'angiotensine II, et réintroduire un diurétique hypokaliémiant si nécessaire ultérieurement ; - soit administrer des doses initiales réduites d'antagoniste de l'angiotensine II et augmenter progressivement la posologie. Dans tous les cas : surveiller la fonction rénale (créatininémie) dans les premières semaines du traitement par l'antagoniste de l'angiotensine II. [Prescription: Losartan 50 mg : 1 cp/j ; Hydrochlorothiazide 25 mg : 1 cp le matin]"
+    ],
+    "date": "28/11/2026 16:04"
+  },
+  "18": {
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Empagliflozine 10 mg : 1 cp/j",
+      "Atorvastatine 80 mg : 1 cp le soir",
+      "Aspirine 75 mg : 1 cp/j",
+      "Ramipril 5 mg : 1 cp/j"
+    ],
+    "analyse_critique": "L'ordonnance actuelle est parfaitement adaptée au profil de ce patient diabétique de type 2 en prévention secondaire post-infarctus. La métformine à 2 g/j est sécurisée avec un DFG de 78 mL/min, respectant la dose maximale de 3 g/j recommandée [RCP METFORMINE EG 500 mg, comprimé pelliculé]. L'association empagliflozine et atorvastatine 80 mg permet d'atteindre les cibles glycémiques (HbA1c 6,9 %) et lipidiques très basses (< 0,7 g/L) imposées par le risque cardiovasculaire élevé [09_Consensus_2026_Dyslipidemies.pdf, p. 19]. L'alerte [KBS : Interaction ACIDE ACETYLSALICYLIQUE + INHIBITEURS DE L'ENZYME DE CONVERSION (Précaution d'emploi)] évoque une précaution d'emploi entre l'aspirine et les IEC, mais elle cible spécifiquement les doses antalgiques ou anti-inflammatoires (≥ 500 mg) ; à la posologie cardioprotectrice de 75 mg/j, le rapport bénéfice/risque reste fortement favorable en prévention secondaire [08_ADA_2026_Risque_cardiovasculaire.pdf, p. 15]. Le ramipril à 5 mg assure un bon contrôle tensionnel (126/76 mmHg) sans nécessiter d'ajustement immédiat. Aucun retrait ni ajout n'est donc justifié. Une surveillance régulière de la fonction rénale, de la kaliémie et de la tolérance musculaire sous statine demeure indispensable.",
+    "sources": [
+      {
+        "type": "rcp",
+        "source": "65501475_metformine_eg_500_mg_comprime_pellicule.md",
+        "name": "METFORMINE EG 500 mg, comprimé pelliculé"
+      },
+      {
+        "type": "document",
+        "source": "09_Consensus_2026_Dyslipidemies.pdf",
+        "page": 19
+      },
+      {
+        "type": "alert",
+        "text": "Interaction ACIDE ACETYLSALICYLIQUE + INHIBITEURS DE L'ENZYME DE CONVERSION (Précaution d'emploi) : Pour des doses anti-inflammatoires d'acide acétylsalicylique (>= 1g par prise et/ou >= 3g par jour) ou pour des doses antalgiques ou antipyrétiques (>= 500 mg par prise et/ou < 3g par jour) : Insuffisance rénale aiguë chez le patient à risque (âgé, déshydraté, sous diurétiques, avec une fonction rénale altérée), par diminution de la filtration glomérulaire secondaire à une diminution de la synthèse des prostaglandines rénales. Par ailleurs, réduction de l'effet antihypertenseur. Conduite à tenir : Hydrater le malade et surveiller la fonction rénale en début de traitement et régulièrement pendant l’association. [Prescription: Aspirine 75 mg : 1 cp/j ; Ramipril 5 mg : 1 cp/j]"
+      },
+      {
+        "type": "document",
+        "source": "08_ADA_2026_Risque_cardiovasculaire.pdf",
+        "page": 15
+      }
+    ],
+    "alerts": [
+      "Interaction ACIDE ACETYLSALICYLIQUE + INHIBITEURS DE L'ENZYME DE CONVERSION (Précaution d'emploi) : Pour des doses anti-inflammatoires d'acide acétylsalicylique (>= 1g par prise et/ou >= 3g par jour) ou pour des doses antalgiques ou antipyrétiques (>= 500 mg par prise et/ou < 3g par jour) : Insuffisance rénale aiguë chez le patient à risque (âgé, déshydraté, sous diurétiques, avec une fonction rénale altérée), par diminution de la filtration glomérulaire secondaire à une diminution de la synthèse des prostaglandines rénales. Par ailleurs, réduction de l'effet antihypertenseur. Conduite à tenir : Hydrater le malade et surveiller la fonction rénale en début de traitement et régulièrement pendant l’association. [Prescription: Aspirine 75 mg : 1 cp/j ; Ramipril 5 mg : 1 cp/j]"
+    ],
+    "date": "28/11/2026 16:04"
+  },
+  "19": {
+    "ordonnance_apres": [
+      "Metformine 500 mg : 1 cp matin et soir",
+      "Insuline glargine U300 : 28 unités SC au coucher",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ],
+    "analyse_critique": "La patiente présente des hypoglycémies nocturnes répétées (< 0,70 g/L) et une glycémie de réveil basse (0,75 g/L), ce qui indique un surdosage en insuline basale chez une personne âgée dont l'HbA1c à 6,6 % est déjà bien contrôlée, voire trop stricte pour son âge [01_HAS_2024_Strategie_therapeutique_du_DT2.pdf, p. 25 ; 03_HAS_2025_Parcours_de_soins_DT2.pdf, p. 59]. Il convient de réduire la dose d'insuline d'environ 15 % (de 34 à 28 unités) et de privilégier un analogue à profil plus plat, comme la glargine U300 ou la dégludec, recommandés spécifiquement en cas de risque hypoglycémique nocturne préoccupant chez le sujet âgé [02_SFD_2025_Traitement_de_l_hyperglycemie.pdf, p. 25]. La metformine est maintenue à 1 g/jour ; cette posologie est sécuritaire avec un DFG à 60 mL/min/1,73 m², conformément aux recommandations de la RCP qui autorisent jusqu'à 3 g/jour dans cette plage de fonction rénale [RCP METFORMINE EG 500 mg, comprimé pelliculé]. Un contrôle régulier de la fonction rénale est nécessaire compte tenu de son âge [RCP METFORMINE EG 500 mg, comprimé pelliculé]. L'atorvastatine 20 mg est poursuivie sans modification, car elle est indiquée dans la prévention cardiovasculaire du diabète et ne nécessite pas d'ajustement en cas d'insuffisance rénale modérée [RCP ATORVASTATINE EG 20 mg, comprimé pelliculé]. Une éducation thérapeutique sur la gestion des hypoglycémies et l'éventuel recours à la mesure continue du glucose doivent être mis en place pour optimiser le suivi [03_HAS_2025_Parcours_de_soins_DT2.pdf, p. 59]. Le contrôle glycémique sera réévalué dans 1 à 2 semaines pour ajuster la dose résiduelle si nécessaire (point basé sur ma pratique clinique habituelle).",
+    "sources": [
+      {
+        "type": "document",
+        "source": "01_HAS_2024_Strategie_therapeutique_du_DT2.pdf",
+        "page": 25
+      },
+      {
+        "type": "document",
+        "source": "03_HAS_2025_Parcours_de_soins_DT2.pdf",
+        "page": 59
+      },
+      {
+        "type": "document",
+        "source": "02_SFD_2025_Traitement_de_l_hyperglycemie.pdf",
+        "page": 25
+      },
+      {
+        "type": "rcp",
+        "source": "65501475_metformine_eg_500_mg_comprime_pellicule.md",
+        "name": "METFORMINE EG 500 mg, comprimé pelliculé"
+      },
+      {
+        "type": "rcp",
+        "source": "65082753_atorvastatine_eg_20_mg_comprime_pellicule.md",
+        "name": "ATORVASTATINE EG 20 mg, comprimé pelliculé"
+      }
+    ],
+    "alerts": [],
+    "date": "28/11/2026 16:05"
+  },
+  "20": {
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Ramipril 10 mg : 1 cp/j",
+      "Atorvastatine 20 mg : 1 cp le soir",
+      "Amlodipine 5 mg : 1 cp/j"
+    ],
+    "analyse_critique": "La pression artérielle moyenne du patient est de 145/92 mmHg, soit au-dessus de l'objectif recommandé de < 140/90 mmHg pour un patient diabétique [12_HAS_Rapport_HTA.pdf, p. 52]. Le ramipril étant déjà à sa dose maximale autorisée de 10 mg/j [RCP RAMIPRIL KRKA 10 mg, comprimé], les recommandations préconisent d'ajouter un antihypertenseur d'une classe différente plutôt que d'augmenter la posologie [12_HAS_Rapport_HTA.pdf, p. 84 ; 12_HAS_Rapport_HTA.pdf, p. 87]. J'ajuste donc l'ordonnance en ajoutant de l'amlodipine 5 mg/j. La metformine à 2000 mg/j est maintenue car le DFG à 75 mL/min/1,73 m² autorise une dose maximale de 3 g/j [RCP METFORMINE EG 500 mg, comprimé pelliculé] et l'HbA1c à 7,0 % est à l'objectif glycémique. L'atorvastatine 20 mg/j est conservée pour la prévention cardiovasculaire primaire, conformément aux consensus recommandant une statine en première intention [09_Consensus_2026_Dyslipidemies.pdf, p. 19]. Un contrôle tensionnel, de la fonction rénale et de la kaliémie est nécessaire dans les semaines suivant l'ajout de l'amlodipine, et un bilan lipidique devra vérifier l'atteinte de la cible LDL-C < 1 g/L [09_Consensus_2026_Dyslipidemies.pdf, p. 19].",
+    "sources": [
+      {
+        "type": "document",
+        "source": "12_HAS_Rapport_HTA.pdf",
+        "page": 52
+      },
+      {
+        "type": "rcp",
+        "source": "68537633_ramipril_krka_10_mg_comprime.md",
+        "name": "RAMIPRIL KRKA 10 mg, comprimé"
+      },
+      {
+        "type": "document",
+        "source": "12_HAS_Rapport_HTA.pdf",
+        "page": 84
+      },
+      {
+        "type": "document",
+        "source": "12_HAS_Rapport_HTA.pdf",
+        "page": 87
+      },
+      {
+        "type": "rcp",
+        "source": "65501475_metformine_eg_500_mg_comprime_pellicule.md",
+        "name": "METFORMINE EG 500 mg, comprimé pelliculé"
+      },
+      {
+        "type": "document",
+        "source": "09_Consensus_2026_Dyslipidemies.pdf",
+        "page": 19
+      }
+    ],
+    "alerts": [],
+    "date": "28/11/2026 16:06"
+  },
+  "21": {
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Losartan 100 mg : 1 cp/j",
+      "Atorvastatine 40 mg : 1 cp le soir",
+      "Empagliflozine 10 mg : 1 cp le matin"
+    ],
+    "analyse_critique": "Le traitement actuel est globalement adapté à la fonction rénale et à l'équilibre cardio-métabolique de la patiente. La metformine à 2 g/j respecte la dose maximale recommandée pour un DFG compris entre 60 et 89 mL/min [RCP METFORMINE EG 500 mg, comprimé pelliculé]. Le losartan à 100 mg/j est maintenu car il assure un contrôle tensionnel optimal (126/76 mmHg) et une kaliémie stable (4,4 mmol/L) dans le cadre de sa MRC [RCP LOSARTAN EG 100 mg, comprimé pelliculé]. L'atorvastatine 40 mg/j constitue une intensité lipidomodulatrice pertinente pour la prévention cardiovasculaire primaire chez le patient diabétique [09_Consensus_2026_Dyslipidemies.pdf, p. 19]. En revanche, l'ajout d'un iSGLT2 s'impose désormais compte tenu de la MRC avec albuminurie persistante, ces molécules apportant un bénéfice néphroprotecteur et cardiovasculaire majeur indépendant du niveau d'HbA1c [02_SFD_2025_Traitement_de_l_hyperglycemie.pdf, p. 22 ; 02_SFD_2025_Traitement_de_l_hyperglycemie.pdf, p. 21 ; 02_SFD_2025_Traitement_de_l_hyperglycemie.pdf, p. 5]. J'ajuste donc l'ordonnance en prescrivant de l'empagliflozine 10 mg/j. Une surveillance de la fonction rénale tous les 3 à 6 mois et un rappel éducatif sur l'hygiène intime restent indispensables pour prévenir les effets indésirables urogénitaux [06_KDIGO_2022_Diabete_et_MRC.pdf, p. 80 ; 05_ADA_2026_Personne_agee.pdf, p. 10].",
+    "sources": [
+      {
+        "type": "rcp",
+        "source": "65501475_metformine_eg_500_mg_comprime_pellicule.md",
+        "name": "METFORMINE EG 500 mg, comprimé pelliculé"
+      },
+      {
+        "type": "rcp",
+        "source": "65029882_losartan_eg_100_mg_comprime_pellicule.md",
+        "name": "LOSARTAN EG 100 mg, comprimé pelliculé"
+      },
+      {
+        "type": "document",
+        "source": "09_Consensus_2026_Dyslipidemies.pdf",
+        "page": 19
+      },
+      {
+        "type": "document",
+        "source": "02_SFD_2025_Traitement_de_l_hyperglycemie.pdf",
+        "page": 22
+      },
+      {
+        "type": "document",
+        "source": "02_SFD_2025_Traitement_de_l_hyperglycemie.pdf",
+        "page": 21
+      },
+      {
+        "type": "document",
+        "source": "02_SFD_2025_Traitement_de_l_hyperglycemie.pdf",
+        "page": 5
+      },
+      {
+        "type": "document",
+        "source": "06_KDIGO_2022_Diabete_et_MRC.pdf",
+        "page": 80
+      },
+      {
+        "type": "document",
+        "source": "05_ADA_2026_Personne_agee.pdf",
+        "page": 10
+      }
+    ],
+    "alerts": [],
+    "date": "28/11/2026 16:06"
+  },
+  "22": {
+    "ordonnance_apres": [
+      "Metformine 500 mg : 1 cp matin et soir",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ],
+    "analyse_critique": "La metformine 500 mg (1 cp matin et soir) est maintenue car la posologie est sécuritaire pour un DFG de 70 mL/min et permet de viser une HbA1c ≤ 7 à 8 % adaptée à l'âge de la patiente [01_HAS_2024_Strategie_therapeutique_du_DT2.pdf, p. 42 ; RCP METFORMINE EG 500 mg, comprimé pelliculé]. L'atorvastatine 20 mg est conservée sans modification, la posologie étant standard pour la prévention cardiovasculaire dans le DT2. Le zolpidem 10 mg est supprimé de l'ordonnance : la RCP recommande une dose maximale de 5 mg chez le sujet âgé [RCP ZOLPIDEM EG 10 mg, comprimé pelliculé sécable], et l'usage chronique est déconseillé [RCP ZOLPIDEM EG 10 mg, comprimé pelliculé sécable]. Cet arrêt est justifié par le risque de chute nocturne, la durée de traitement de 3 ans et la demande de la patiente, avec mise en place d'un sevrage progressif pour prévenir les effets de rebond. Une surveillance de la fonction rénale tous les 6 à 12 mois et un contrôle glycémique régulier seront maintenus [05_ADA_2026_Personne_agee.pdf, p. 10]. Des mesures non médicamenteuses pour l'hygiène du sommeil et la prévention des chutes seront privilégiées.",
+    "sources": [
+      {
+        "type": "document",
+        "source": "01_HAS_2024_Strategie_therapeutique_du_DT2.pdf",
+        "page": 42
+      },
+      {
+        "type": "rcp",
+        "source": "65501475_metformine_eg_500_mg_comprime_pellicule.md",
+        "name": "METFORMINE EG 500 mg, comprimé pelliculé"
+      },
+      {
+        "type": "rcp",
+        "source": "69019024_zolpidem_eg_10_mg_comprime_pellicule_secable.md",
+        "name": "ZOLPIDEM EG 10 mg, comprimé pelliculé sécable"
+      },
+      {
+        "type": "document",
+        "source": "05_ADA_2026_Personne_agee.pdf",
+        "page": 10
+      }
+    ],
+    "alerts": [],
+    "date": "28/11/2026 16:07"
+  },
+  "23": {
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Atorvastatine 20 mg : 1 cp le soir",
+      "Sitagliptine 100 mg : 1 cp le matin"
+    ],
+    "analyse_critique": "L'HbA1c à 9,1 % révèle un contrôle glycémique insuffisant sous metformine 2 000 mg/jour, dose maximale recommandée pour un DFG de 88 mL/min/1,73 m² [RCP METFORMINE EG 500 mg, comprimé pelliculé]. J'ajoute donc la sitagliptine 100 mg en seconde ligne orale, en respectant le refus d'injection du patient. L'atorvastatine 20 mg est maintenue pour la prévention cardiovasculaire primaire, conformément à la recommandation d'utiliser les statines en première intention chez le diabétique [09_Consensus_2026_Dyslipidemies.pdf, p. 19]. La pression artérielle est bien contrôlée à 122/76 mmHg, justifiant l'absence de traitement antihypertenseur [12_HAS_Rapport_HTA.pdf, p. 52]. Un suivi annuel de la fonction rénale et de la vitamine B12 est recommandé sous traitement métforminique au long cours [06_KDIGO_2022_Diabete_et_MRC.pdf, p. 82]. Le dosage du LDL-c devra être réalisé pour vérifier l'atteinte de la cible < 1 g/L [09_Consensus_2026_Dyslipidemies.pdf, p. 19].",
+    "sources": [
+      {
+        "type": "rcp",
+        "source": "65501475_metformine_eg_500_mg_comprime_pellicule.md",
+        "name": "METFORMINE EG 500 mg, comprimé pelliculé"
+      },
+      {
+        "type": "document",
+        "source": "09_Consensus_2026_Dyslipidemies.pdf",
+        "page": 19
+      },
+      {
+        "type": "document",
+        "source": "12_HAS_Rapport_HTA.pdf",
+        "page": 52
+      },
+      {
+        "type": "document",
+        "source": "06_KDIGO_2022_Diabete_et_MRC.pdf",
+        "page": 82
+      }
+    ],
+    "alerts": [],
+    "date": "28/11/2026 16:07"
+  },
+  "24": {
+    "ordonnance_apres": [
+      "Metformine 850 mg : 1 cp matin et soir",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ],
+    "analyse_critique": "La prescription actuelle associe deux sulfamides hypoglycémiants (glibenclamide et gliclazide), ce qui constitue une erreur thérapeutique majeure et la cause directe des hypoglycémies symptomatiques rapportées. [01_HAS_2024_Strategie_therapeutique_du_DT2.pdf, p. 29] recommande une prudence particulière avec les sulfamides en cas de risque hypoglycémiant, et [05_ADA_2026_Personne_agee.pdf, p. 10] déconseille formellement la glibenclamide chez les patients âgés ou à risque en raison de sa longue demi-vie et de ses métabolites actifs. Compte tenu d'un équilibre glycémique déjà optimal (HbA1c à 6,4 %, glycémies capillaires à 0,52–0,65 g/L), la poursuite de tout sécrétagogue est inutile et dangereuse. [02_SFD_2025_Traitement_de_l_hyperglycemie.pdf, p. 3] préconise de désescalader ou d'arrêter les traitements à risque hypoglycémiant lorsque l'objectif est atteint. Je supprime donc la glibenclamide et la gliclazide. La metformine à 1700 mg/jour est maintenue car elle est efficace, ne provoque pas d'hypoglycémie et sa posologie est adaptée à un DFG de 74 mL/min. [RCP METFORMINE EG 850 mg, comprimé pelliculé] L'atorvastatine 20 mg est poursuivie pour la prévention cardiovasculaire primaire, conformément aux recommandations. [09_Consensus_2026_Dyslipidemies.pdf, p. 19] Un suivi régulier de la fonction rénale (tous les 6 mois) et de l'autosurveillance glycémique sera mis en place pour ajuster la metformine si nécessaire et prévenir toute récidive d'hypoglycémie. [05_ADA_2026_Personne_agee.pdf, p. 10]",
+    "sources": [
+      {
+        "type": "document",
+        "source": "01_HAS_2024_Strategie_therapeutique_du_DT2.pdf",
+        "page": 29
+      },
+      {
+        "type": "document",
+        "source": "05_ADA_2026_Personne_agee.pdf",
+        "page": 10
+      },
+      {
+        "type": "document",
+        "source": "02_SFD_2025_Traitement_de_l_hyperglycemie.pdf",
+        "page": 3
+      },
+      {
+        "type": "rcp",
+        "source": "62818762_metformine_eg_850_mg_comprime_pellicule.md",
+        "name": "METFORMINE EG 850 mg, comprimé pelliculé"
+      },
+      {
+        "type": "document",
+        "source": "09_Consensus_2026_Dyslipidemies.pdf",
+        "page": 19
+      }
+    ],
+    "alerts": [],
+    "date": "28/11/2026 16:08"
+  },
+  "25": {
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Atorvastatine 80 mg : 1 cp le soir",
+      "Aspirine 75 mg : 1 cp/j",
+      "Ramipril 10 mg : 1 cp/j",
+      "Ézétimibe 10 mg : 1 cp le soir"
+    ],
+    "analyse_critique": "Le patient présente une coronaropathie avérée avec un LDL à 0,87 g/L, dépassant la cible de prévention secondaire de < 0,7 g/L [09_Consensus_2026_Dyslipidemies.pdf, p. 19]. L'atorvastatine 80 mg est maintenue à la dose maximale tolérée, et l'ajout d'ézétimibe 10 mg est indiqué pour atteindre l'objectif lipidique [09_Consensus_2026_Dyslipidemies.pdf, p. 19]. La ramipril est augmentée de 5 mg à 10 mg/jour, conformément à la dose cible de prévention cardiovasculaire recommandée dans la RCP [RCP RAMIPRIL KRKA 5 mg, comprimé]. L'aspirine 75 mg est maintenue car elle est clairement indiquée en prévention secondaire après un événement coronarien, le rapport bénéfice/risque étant favorable [08_ADA_2026_Risque_cardiovasculaire.pdf, p. 15]. La metformine 2 g/jour est conservée sans modification, la fonction rénale (DFG 81) étant compatible avec cette posologie [RCP METFORMINE EG 500 mg, comprimé pelliculé]. L'alerte [KBS : Interaction ACIDE ACETYLSALICYLIQUE + INHIBITEURS DE L'ENZYME DE CONVERSION (Précaution d'emploi)] signale une interaction entre l'aspirine et l'IEC ; bien que de niveau précaution, une surveillance régulière de la fonction rénale, de la kaliémie et de la tension artérielle est recommandée, surtout lors de l'augmentation de la dose de ramipril. L'HbA1c à 7,1 % reste acceptable pour un patient de 67 ans, sans nécessité d'intensification immédiate [02_SFD_2025_Traitement_de_l_hyperglycemie.pdf, p. 3].",
+    "sources": [
+      {
+        "type": "document",
+        "source": "09_Consensus_2026_Dyslipidemies.pdf",
+        "page": 19
+      },
+      {
+        "type": "rcp",
+        "source": "60168465_ramipril_krka_5_mg_comprime.md",
+        "name": "RAMIPRIL KRKA 5 mg, comprimé"
+      },
+      {
+        "type": "document",
+        "source": "08_ADA_2026_Risque_cardiovasculaire.pdf",
+        "page": 15
+      },
+      {
+        "type": "rcp",
+        "source": "65501475_metformine_eg_500_mg_comprime_pellicule.md",
+        "name": "METFORMINE EG 500 mg, comprimé pelliculé"
+      },
+      {
+        "type": "alert",
+        "text": "Interaction ACIDE ACETYLSALICYLIQUE + INHIBITEURS DE L'ENZYME DE CONVERSION (Précaution d'emploi) : Pour des doses anti-inflammatoires d'acide acétylsalicylique (>= 1g par prise et/ou >= 3g par jour) ou pour des doses antalgiques ou antipyrétiques (>= 500 mg par prise et/ou < 3g par jour) : Insuffisance rénale aiguë chez le patient à risque (âgé, déshydraté, sous diurétiques, avec une fonction rénale altérée), par diminution de la filtration glomérulaire secondaire à une diminution de la synthèse des prostaglandines rénales. Par ailleurs, réduction de l'effet antihypertenseur. Conduite à tenir : Hydrater le malade et surveiller la fonction rénale en début de traitement et régulièrement pendant l’association. [Prescription: Aspirine 75 mg : 1 cp/j ; Ramipril 5 mg : 1 cp/j]"
+      },
+      {
+        "type": "document",
+        "source": "02_SFD_2025_Traitement_de_l_hyperglycemie.pdf",
+        "page": 3
+      }
+    ],
+    "alerts": [
+      "Interaction ACIDE ACETYLSALICYLIQUE + INHIBITEURS DE L'ENZYME DE CONVERSION (Précaution d'emploi) : Pour des doses anti-inflammatoires d'acide acétylsalicylique (>= 1g par prise et/ou >= 3g par jour) ou pour des doses antalgiques ou antipyrétiques (>= 500 mg par prise et/ou < 3g par jour) : Insuffisance rénale aiguë chez le patient à risque (âgé, déshydraté, sous diurétiques, avec une fonction rénale altérée), par diminution de la filtration glomérulaire secondaire à une diminution de la synthèse des prostaglandines rénales. Par ailleurs, réduction de l'effet antihypertenseur. Conduite à tenir : Hydrater le malade et surveiller la fonction rénale en début de traitement et régulièrement pendant l’association. [Prescription: Aspirine 75 mg : 1 cp/j ; Ramipril 5 mg : 1 cp/j]"
+    ],
+    "date": "28/11/2026 16:08"
+  },
+  "26": {
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Ramipril 10 mg : 1 cp/j",
+      "Amlodipine 10 mg : 1 cp/j",
+      "Indapamide LP 1,5 mg : 1 cp le matin",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ],
+    "analyse_critique": "La pression artérielle diurne reste non contrôlée (152/91 mmHg) malgré quatre antihypertenseurs, une observance vérifiée et un apport sodé exploré, ce qui correspond à une hypertension résistante nécessitant un avis spécialisé [12_HAS_Rapport_HTA.pdf, p. 121]. L'association IEC et diurétique thiazidique est maintenue mais impose une surveillance biologique rapprochée de la fonction rénale et de la kaliémie, conformément aux précautions d'emploi [KBS : Interaction DIURÉTIQUES HYPOKALIÉMIANTS + INHIBITEURS DE L'ENZYME DE CONVERSION (Précaution d'emploi) ; RCP RAMIPRIL KRKA 10 mg, comprimé]. La metformine à 2 g/j est adaptée à un DFG de 68 mL/min/1,73 m², la dose maximale étant de 3 g/j dans cette fourchette [RCP METFORMINE EG 500 mg, comprimé pelliculé ; 06_KDIGO_2022_Diabete_et_MRC.pdf, p. 82]. L'atorvastatine 20 mg est conservée en attendant le bilan lipidique pour vérifier l'atteinte de la cible LDL-C (< 1 g/L) recommandée chez la patiente diabétique [09_Consensus_2026_Dyslipidemies.pdf, p. 19]. Aucune modification posologique n'est justifiée à ce stade, mais un suivi régulier et une orientation spécialisée sont recommandés.",
+    "sources": [
+      {
+        "type": "document",
+        "source": "12_HAS_Rapport_HTA.pdf",
+        "page": 121
+      },
+      {
+        "type": "alert",
+        "text": "Interaction DIURÉTIQUES HYPOKALIÉMIANTS + INHIBITEURS DE L'ENZYME DE CONVERSION (Précaution d'emploi) : Risque d'hypotension artérielle brutale et/ou d'insuffisance rénale aiguë lors de l'instauration ou de l'augmentation de la posologie d'un traitement par un inhibiteur de l'enzyme de conversion en cas de déplétion hydrosodée préexistante. Conduite à tenir : Dans l'hypertension artérielle, lorsqu'un traitement diurétique préalable a pu entraîner une déplétion hydrosodée, il faut : - soit arrêter le diurétique avant de débuter le traitement par l'IEC, et réintroduire un diurétique hypokaliémiant si nécessaire ultérieurement ; - soit administrer des doses initiales réduites d'IEC et augmenter progressivement la posologie. Dans l'insuffisance cardiaque congestive traitée par diurétiques, commencer par une dose très faible d'IEC, éventuellement après réduction de la dose du diurétique hypokaliémient associé. Dans tous les cas : surveiller la fonction rénale (créatininémie) dans les premières semaines du traitement par l'IEC. [Prescription: Indapamide LP 1,5 mg : 1 cp le matin ; Ramipril 10 mg : 1 cp/j]"
+      },
+      {
+        "type": "rcp",
+        "source": "68537633_ramipril_krka_10_mg_comprime.md",
+        "name": "RAMIPRIL KRKA 10 mg, comprimé"
+      },
+      {
+        "type": "rcp",
+        "source": "65501475_metformine_eg_500_mg_comprime_pellicule.md",
+        "name": "METFORMINE EG 500 mg, comprimé pelliculé"
+      },
+      {
+        "type": "document",
+        "source": "06_KDIGO_2022_Diabete_et_MRC.pdf",
+        "page": 82
+      },
+      {
+        "type": "document",
+        "source": "09_Consensus_2026_Dyslipidemies.pdf",
+        "page": 19
+      }
+    ],
+    "alerts": [
+      "Interaction DIURÉTIQUES HYPOKALIÉMIANTS + INHIBITEURS DE L'ENZYME DE CONVERSION (Précaution d'emploi) : Risque d'hypotension artérielle brutale et/ou d'insuffisance rénale aiguë lors de l'instauration ou de l'augmentation de la posologie d'un traitement par un inhibiteur de l'enzyme de conversion en cas de déplétion hydrosodée préexistante. Conduite à tenir : Dans l'hypertension artérielle, lorsqu'un traitement diurétique préalable a pu entraîner une déplétion hydrosodée, il faut : - soit arrêter le diurétique avant de débuter le traitement par l'IEC, et réintroduire un diurétique hypokaliémiant si nécessaire ultérieurement ; - soit administrer des doses initiales réduites d'IEC et augmenter progressivement la posologie. Dans l'insuffisance cardiaque congestive traitée par diurétiques, commencer par une dose très faible d'IEC, éventuellement après réduction de la dose du diurétique hypokaliémient associé. Dans tous les cas : surveiller la fonction rénale (créatininémie) dans les premières semaines du traitement par l'IEC. [Prescription: Indapamide LP 1,5 mg : 1 cp le matin ; Ramipril 10 mg : 1 cp/j]"
+    ],
+    "date": "28/11/2026 16:09"
+  },
+  "27": {
+    "ordonnance_apres": [
+      "Metformine 500 mg : 1 cp matin et soir",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ],
+    "analyse_critique": "Le furosémide doit être arrêté car son indication initiale (œdème transitoire) n’existe plus, aucun signe de congestion n’est présent et les diurétiques de l’anse ne sont pas recommandés hors IC ou insuffisance rénale avancée [10_ESH_2023_Hypertension_arterielle.pdf, p. 57]. Cette molécule peut contribuer à l’hypotension orthostatique observée et à la kaliémie basse, justifiant sa suspension pour rétablir l’équilibre volémique [12_HAS_Rapport_HTA.pdf, p. 92]. La métformine à 1 g/jour est maintenue car le DFG de 66 mL/min autorise jusqu’à 3 g/jour sans restriction majeure [RCP METFORMINE EG 500 mg, comprimé pelliculé]. L’alerte [KBS : Interaction DIURÉTIQUES DE L'ANSE + METFORMINE (Précaution d'emploi)] évoque un risque d’acidose lactique lié aux diurétiques de l’anse, mais il s’agit d’une précaution d’emploi non confirmée par la biologie actuelle ; l’arrêt du furosémide écarte par ailleurs ce risque iatrogène. La surveillance de la fonction rénale tous les 3 à 6 mois reste indispensable chez ce sujet âgé [05_ADA_2026_Personne_agee.pdf, p. 10]. L’atorvastatine 20 mg est poursuivie inchangée, sa posologie étant conforme aux recommandations de prévention cardiovasculaire dans le DT2 [RCP ATORVASTATINE EG 20 mg, comprimé pelliculé]. Un contrôle tensionnel et ionogramme sera réalisé dans quelques semaines après l’arrêt du diurétique.",
+    "sources": [
+      {
+        "type": "document",
+        "source": "10_ESH_2023_Hypertension_arterielle.pdf",
+        "page": 57
+      },
+      {
+        "type": "document",
+        "source": "12_HAS_Rapport_HTA.pdf",
+        "page": 92
+      },
+      {
+        "type": "rcp",
+        "source": "65501475_metformine_eg_500_mg_comprime_pellicule.md",
+        "name": "METFORMINE EG 500 mg, comprimé pelliculé"
+      },
+      {
+        "type": "alert",
+        "text": "Interaction DIURÉTIQUES DE L'ANSE + METFORMINE (Précaution d'emploi) : Acidose lactique due à la metformine, déclenchée par une éventuelle insuffisance rénale fonctionnelle, liée aux diurétiques de l'anse. Conduite à tenir : Ne pas utiliser la metformine lorsque la créatininémie dépasse 15 mg/l (135 µmol/l) chez l'homme, et 12 mg/l (110 µmol/l) chez la femme. [Prescription: Furosémide 40 mg : 1 cp le matin ; Metformine 500 mg : 1 cp matin et soir]"
+      },
+      {
+        "type": "document",
+        "source": "05_ADA_2026_Personne_agee.pdf",
+        "page": 10
+      },
+      {
+        "type": "rcp",
+        "source": "65082753_atorvastatine_eg_20_mg_comprime_pellicule.md",
+        "name": "ATORVASTATINE EG 20 mg, comprimé pelliculé"
+      }
+    ],
+    "alerts": [
+      "Interaction DIURÉTIQUES DE L'ANSE + METFORMINE (Précaution d'emploi) : Acidose lactique due à la metformine, déclenchée par une éventuelle insuffisance rénale fonctionnelle, liée aux diurétiques de l'anse. Conduite à tenir : Ne pas utiliser la metformine lorsque la créatininémie dépasse 15 mg/l (135 µmol/l) chez l'homme, et 12 mg/l (110 µmol/l) chez la femme. [Prescription: Furosémide 40 mg : 1 cp le matin ; Metformine 500 mg : 1 cp matin et soir]"
+    ],
+    "date": "28/11/2026 16:09"
+  },
+  "28": {
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Losartan 100 mg : 1 cp/j",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ],
+    "analyse_critique": "La prescription initiale doit être modifiée en raison d'une hyponatrémie modérée (Na 127 mmol/L) associée à des symptômes de fatigue et nausées. L'étiologie de ce trouble repose sur ma connaissance clinique courante des effets des thiazidiques, corroborée par les données sur les troubles hydroélectrolytiques [10_ESH_2023_Hypertension_arterielle.pdf, p. 57]. L'hydrochlorothiazide doit donc être arrêté immédiatement. La tension artérielle est bien contrôlée (126/74 mmHg) sous losartan 100 mg, qui reste indiquée pour la protection rénale chez le patient diabétique [12_HAS_Rapport_HTA.pdf, p. 95]. L'alerte [KBS : Interaction ANTAGONISTES DES RÉCEPTEURS DE L'ANGIOTENSINE II + DIURÉTIQUES HYPOKALIÉMIANTS (Précaution d'emploi)] concernant l'association ARA2/diurétique hypokaliémiant est levée par l'arrêt du diurétique, mais une surveillance de la fonction rénale et de la kaliémie est recommandée dans les semaines suivantes [KBS : Interaction ANTAGONISTES DES RÉCEPTEURS DE L'ANGIOTENSINE II + DIURÉTIQUES HYPOKALIÉMIANTS (Précaution d'emploi)]. La metformine à 2000 mg/j est compatible avec un DFG de 62 mL/min selon le RCP [RCP METFORMINE EG 500 mg, comprimé pelliculé], mais compte tenu des symptômes digestifs et du risque de déshydratation, il convient de la suspendre temporairement en cas d'aggravation ou de persistance des nausées, conformément aux recommandations pour les situations d'intercurrence aiguë [05_ADA_2026_Personne_agee.pdf, p. 10]. L'atorvastatine 20 mg est maintenue pour la prévention cardiovasculaire. Un contrôle biologique (ionogramme, DFG) doit être réalisé dans 7 à 10 jours pour vérifier la correction de l'hyponatrémie et l'adaptation tensionnelle.",
+    "sources": [
+      {
+        "type": "document",
+        "source": "10_ESH_2023_Hypertension_arterielle.pdf",
+        "page": 57
+      },
+      {
+        "type": "document",
+        "source": "12_HAS_Rapport_HTA.pdf",
+        "page": 95
+      },
+      {
+        "type": "alert",
+        "text": "Interaction ANTAGONISTES DES RÉCEPTEURS DE L'ANGIOTENSINE II + DIURÉTIQUES HYPOKALIÉMIANTS (Précaution d'emploi) : Risque d'hypotension artérielle brutale et/ou d'insuffisance rénale aiguë lors de l'instauration ou de l'augmentation de la posologie d'un traitement par un antagoniste de l'angiotensine II en cas de déplétion hydrosodée préexistante. Conduite à tenir : Dans l'hypertension artérielle, lorsqu'un traitement diurétique préalable a pu entraîner une déplétion hydrosodée, il faut : - soit arrêter le diurétique avant de débuter le traitement par l'antagoniste de l'angiotensine II, et réintroduire un diurétique hypokaliémiant si nécessaire ultérieurement ; - soit administrer des doses initiales réduites d'antagoniste de l'angiotensine II et augmenter progressivement la posologie. Dans tous les cas : surveiller la fonction rénale (créatininémie) dans les premières semaines du traitement par l'antagoniste de l'angiotensine II. [Prescription: Losartan 100 mg : 1 cp/j ; Hydrochlorothiazide 25 mg : 1 cp le matin]"
+      },
+      {
+        "type": "rcp",
+        "source": "65501475_metformine_eg_500_mg_comprime_pellicule.md",
+        "name": "METFORMINE EG 500 mg, comprimé pelliculé"
+      },
+      {
+        "type": "document",
+        "source": "05_ADA_2026_Personne_agee.pdf",
+        "page": 10
+      }
+    ],
+    "alerts": [
+      "Interaction ANTAGONISTES DES RÉCEPTEURS DE L'ANGIOTENSINE II + DIURÉTIQUES HYPOKALIÉMIANTS (Précaution d'emploi) : Risque d'hypotension artérielle brutale et/ou d'insuffisance rénale aiguë lors de l'instauration ou de l'augmentation de la posologie d'un traitement par un antagoniste de l'angiotensine II en cas de déplétion hydrosodée préexistante. Conduite à tenir : Dans l'hypertension artérielle, lorsqu'un traitement diurétique préalable a pu entraîner une déplétion hydrosodée, il faut : - soit arrêter le diurétique avant de débuter le traitement par l'antagoniste de l'angiotensine II, et réintroduire un diurétique hypokaliémiant si nécessaire ultérieurement ; - soit administrer des doses initiales réduites d'antagoniste de l'angiotensine II et augmenter progressivement la posologie. Dans tous les cas : surveiller la fonction rénale (créatininémie) dans les premières semaines du traitement par l'antagoniste de l'angiotensine II. [Prescription: Losartan 100 mg : 1 cp/j ; Hydrochlorothiazide 25 mg : 1 cp le matin]"
+    ],
+    "date": "28/11/2026 16:10"
+  },
+  "29": {
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Atorvastatine 20 mg : 1 cp le soir",
+      "Dapagliflozine 10 mg : 1 cp le matin"
+    ],
+    "analyse_critique": "Le patient présente un diabète très déséquilibré avec une HbA1c à 11,8 %, une glycémie veineuse à 3,15 g/L et un syndrome polyuro-polydipsique associé à un amaigrissement, ce qui correspond à une situation de diabète très déséquilibré nécessitant une intensification immédiate [01_HAS_2024_Strategie_therapeutique_du_DT2.pdf, p. 20]. La metformine à 2 g/j est maintenue car le DFG de 84 mL/min permet une dose maximale de 3 g/j sans contre-indication [RCP METFORMINE EG 500 mg, comprimé pelliculé]. L'atorvastatine 20 mg est conservée pour la prévention cardiovasculaire primaire, recommandée chez tout patient diabétique de plus de 40 ans [09_Consensus_2026_Dyslipidemies.pdf, p. 19 ; 09_Consensus_2026_Dyslipidemies.pdf, p. 10]. Conformément à [01_HAS_2024_Strategie_therapeutique_du_DT2.pdf, p. 20], j'ai instauré une bithérapie en ajoutant un iSGLT2 (Dapagliflozine 10 mg : 1 cp le matin) pour son efficacité hypoglycémiante et ses bénéfices cardiovasculaires et rénaux. Une surveillance de la fonction rénale, de la glycémie et du poids est indispensable, ainsi qu'une éducation sur les risques d'infections génitales et d'acidocétose normoglycémique. Ce choix thérapeutique s'appuie sur les guidelines fournies et sur les pratiques standards de prise en charge du DT2.",
+    "sources": [
+      {
+        "type": "document",
+        "source": "01_HAS_2024_Strategie_therapeutique_du_DT2.pdf",
+        "page": 20
+      },
+      {
+        "type": "rcp",
+        "source": "65501475_metformine_eg_500_mg_comprime_pellicule.md",
+        "name": "METFORMINE EG 500 mg, comprimé pelliculé"
+      },
+      {
+        "type": "document",
+        "source": "09_Consensus_2026_Dyslipidemies.pdf",
+        "page": 19
+      },
+      {
+        "type": "document",
+        "source": "09_Consensus_2026_Dyslipidemies.pdf",
+        "page": 10
+      }
+    ],
+    "alerts": [],
+    "date": "28/11/2026 16:10"
+  },
+  "30": {
+    "ordonnance_apres": [
+      "Metformine 1 000 mg : 1 cp matin et soir",
+      "Empagliflozine 10 mg : 1 cp/j",
+      "Losartan 50 mg : 1 cp/j",
+      "Atorvastatine 20 mg : 1 cp le soir"
+    ],
+    "analyse_critique": "L’HbA1c à 6,9 % respecte l’objectif cible de ≤ 7 % pour cette patiente [03_HAS_2025_Parcours_de_soins_DT2.pdf, p. 89]. La metformine à 2 g/j est adaptée à son DFG de 79 mL/min/1,73 m², la dose maximale étant de 3 g/j dans cette plage [RCP METFORMINE EG 500 mg, comprimé pelliculé]. L’empagliflozine 10 mg/j est bien tolérée et sécurisée à ce niveau de fonction rénale [06_KDIGO_2022_Diabete_et_MRC.pdf, p. 80]. La losartan 50 mg/j maintient une pression artérielle bien contrôlée (126/78 mmHg) sans protéinurie justifiant une augmentation [RCP LOSARTAN KRKA 50 mg, comprimé pelliculé]. L’atorvastatine 20 mg/j a permis d’atteindre l’objectif de LDL-C < 1 g/L recommandé pour la prévention primaire chez le diabétique [09_Consensus_2026_Dyslipidemies.pdf, p. 19]. Le potassium est normal (4,2 mmol/L). Aucun ajustement n’est nécessaire. Un suivi régulier de la fonction rénale, de la kaliémie et de l’HbA1c reste recommandé.",
+    "sources": [
+      {
+        "type": "document",
+        "source": "03_HAS_2025_Parcours_de_soins_DT2.pdf",
+        "page": 89
+      },
+      {
+        "type": "rcp",
+        "source": "65501475_metformine_eg_500_mg_comprime_pellicule.md",
+        "name": "METFORMINE EG 500 mg, comprimé pelliculé"
+      },
+      {
+        "type": "document",
+        "source": "06_KDIGO_2022_Diabete_et_MRC.pdf",
+        "page": 80
+      },
+      {
+        "type": "rcp",
+        "source": "62270675_losartan_krka_50_mg_comprime_pellicule.md",
+        "name": "LOSARTAN KRKA 50 mg, comprimé pelliculé"
+      },
+      {
+        "type": "document",
+        "source": "09_Consensus_2026_Dyslipidemies.pdf",
+        "page": 19
+      }
+    ],
+    "alerts": [],
+    "date": "28/11/2026 16:11"
+  }
+}

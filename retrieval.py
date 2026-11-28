@@ -16,7 +16,7 @@ MAX_LLM_PASSAGES = 4
 # Prefix recommended by Qwen3-Embedding, for queries only
 INSTRUCTION = "Instruct: Retrieve the medical guidelines useful to analyse this prescription\nQuery: "
 
-LLM_CONTEXT_PROMPT = """You are a French clinical pharmacist. You are given the case of a patient living with type 2
+LLM_CONTEXT_PROMPT = """You are a French general practitioner. You are given the case of a patient living with type 2
 diabetes in JSON. Write up to 8 short sentences to search the guidelines: the patient's notable conditions, the
 targets to check (HbA1c, blood pressure, LDL), the likely indication of the notable treatments and the drug
 combinations to check. Describe the situation, do not judge the prescription.

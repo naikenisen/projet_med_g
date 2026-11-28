@@ -26,7 +26,7 @@ def save_results(results):
         json.dump(results, file, ensure_ascii=False, indent=2)
 
 
-# Full analysis of one patient; on failure, the error is saved instead of a result
+# Full review of one patient; on failure, the error is saved instead of a result
 def analyse(record, backend: InferenceBackend | None = None):
     backend = backend if backend is not None else InferenceBackend()
     date = datetime.now().strftime("%d/%m/%Y %H:%M")

@@ -7,13 +7,13 @@ import streamlit as st
 
 
 HOSPITAL_NAME = "CHU Dijon Bourgogne"
-SOFTWARE_NAME = "Logiciel d'analyse pharmaceutique assistée par IA"
+SOFTWARE_NAME = "Révision d'ordonnance assistée par IA"
 STYLE_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "style.css")
 
 
 # Must be the first Streamlit call of the script
 def configure_page():
-    st.set_page_config(page_title=f"{HOSPITAL_NAME} - Analyse pharmaceutique", layout="wide")
+    st.set_page_config(page_title=f"{HOSPITAL_NAME} - Révision d'ordonnance", layout="wide")
 
 
 def inject_style():
